@@ -3,7 +3,7 @@
 ! Description: A simple porn blacklist with minimal false positives.
 ! Homepage: https://github.com/NyeUsr/Blacklist/
 ! Expires: 8 hours
-! Version: 64N
+! Version: 65N
 
 ! Resources ---------------------------------------------------------
 ! How Porn Is Destroying You and Our Country                        |
@@ -162,7 +162,7 @@ barely%20legal$all
 
 ! Block adult TLDs
 ||porn^
-! dead 2026-11-08 ||xxx^
+||xxx^
 ||sex^
 ||sexy^
 ||exposed^
@@ -189,7 +189,7 @@ barely%20legal$all
 ||lostlife.app^
 ||lostlife.me^
 ||lost-life.net^
-||lostlifeapk.com^
+! dead 2026-11-15 ||lostlifeapk.com^
 ||naughty-capy.itch.io^
 ||oppaiman.itch.io^
 ||escape-sauce.itch.io^
@@ -248,7 +248,7 @@ barely%20legal$all
 ||dreamgf.ai^
 ||deepnude.ca^
 ||nudify.online^
-||deep-nude.ai^
+! dead 2026-11-15 ||deep-nude.ai^
 ||pornjoy.ai^
 ||candy.ai^
 ||deepnudify.com^
@@ -258,13 +258,13 @@ barely%20legal$all
 ||deepnudenow.com^
 ||deepnude.com^
 ||nsfwartgenerator.ai^
-||makenude.ai^
+! dead 2026-11-15 ||makenude.ai^
 ||deep-nude.co^
 ||undress.love^
 ||deepsukebe.io^
 ||nudeme.net^
 ||undress.vip^
-||nubee.ai^
+! dead 2026-11-15 ||nubee.ai^
 ||undress.show^
 ||nudify.site^
 ||pornderful.ai^
@@ -277,7 +277,7 @@ barely%20legal$all
 ||pornbest.org^
 ||paidpornsitesworld.com^
 ||porngen.art^
-||penly.ai^
+! dead 2026-11-15 ||penly.ai^
 ||foxy.ai^
 ||glamgirls.ai^
 ||ehentai.ai^
@@ -539,7 +539,7 @@ barely%20legal$all
 ||adultvideocdn.com^
 ||cosplayporntube.com^
 ||nudevista.at^
-||simply-porn.com^
+! dead 2026-11-15 ||simply-porn.com^
 ||simply-cosplay.com^
 ! dead 2026-05-19 ||xxx-pic.cz^
 ||wonporn.com^
@@ -649,7 +649,7 @@ barely%20legal$all
 ||nastypornpics.com^
 ||devilsfilm.com^
 ||fuckingawesome.com^
-||voyeurstyle.com^
+! dead 2026-11-15 ||voyeurstyle.com^
 ||girlsoutwest.com^
 ||asiansexdiary.com^
 ||karupsha.com^
@@ -814,7 +814,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||fuckpics.top^
 !||hdpornpics.net^
 ! dead 2026-05-19 ||badamateurporn.com^
-||coedcherry.xyz^
+! dead 2026-11-15 ||coedcherry.xyz^
 ||freshsperm.com^
 ! dead 2026-05-19 ||fuckpics.vip^
 ||got.sex^
@@ -842,7 +842,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||hootdatings.life^
 ! dead 2026-07-26 ||fap.plus^
 ||xnxxx.world^
-||xnxx.town^
+! dead 2026-11-15 ||xnxx.town^
 ||ticxxx.com^
 ||imake.porn^
 ! dead 2026-05-19 ||gayporn18.net^
@@ -989,7 +989,7 @@ barely%20legal$all
 ||wildvintageporn.com^
 ||vintagepornworld.com^
 ||xvintagesex.com^
-! dead 2026-05-19 ||onpornhub.com^
+||onpornhub.com^
 ||kilolesbians.com^
 ||castingporntrends.com^
 ||hdmomxxx.pro^
@@ -1015,7 +1015,7 @@ barely%20legal$all
 ||ediporn.com^
 ! dead 2026-05-19 ||tubekiwi.com^
 ! dead 2026-05-19 ||paydayxxx3.com^
-||kompozvideos.com^
+! dead 2026-11-15 ||kompozvideos.com^
 ! dead 2026-08-02 ||hhporns.com^
 ||sexsite.info^
 ||netsex.org^
@@ -1131,10 +1131,10 @@ barely%20legal$all
 ||aiexotic.com^
 ||made.porn^
 ||pornpen.ai^
-||pornjourney.ai^
+! dead 2026-11-15 ||pornjourney.ai^
 ||pornmake.ai^
-||promptchan.ai^
-||pornx.ai^
+! dead 2026-11-15 ||promptchan.ai^
+! dead 2026-11-15 ||pornx.ai^
 ||pornlabs.net^
 ||makeporn.ai^
 ||live3d.io^
@@ -1219,7 +1219,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||blackdaddy.top^
 ||ahtops.com^
 ||xxxbit.com^
-! dead 2026-11-08 ||bunnyhouse.top^
+||bunnyhouse.top^
 ! dead 2026-11-01 ||sexyhouse.top^
 ||bigboxxxx.top^
 ||bodyxxx.top^
@@ -1281,7 +1281,7 @@ barely%20legal$all
 ||tikporntok.com^
 ||tt8teen.com^
 ||iwantu.app^
-||tiktok18.tv^
+! dead 2026-11-15 ||tiktok18.tv^
 ||fap.bar^
 ||porn-app.com^
 ||nsfwswipe.com^
@@ -1295,7 +1295,7 @@ barely%20legal$all
 ||thefappening.plus^
 ||nudogram.com^
 ||cfake.com^
-||celebrityrevealer.com^
+! dead 2026-11-15 ||celebrityrevealer.com^
 ||porndeepfake.net^
 ||savitahd.net^
 ||celebritysex.co^
@@ -1341,7 +1341,7 @@ barely%20legal$all
 ||severeporn.com^
 ||xkeezmovies.com^
 ||fullxxxmovies.net^
-! dead 2026-11-08 ||yourfreeporn.tv^
+||yourfreeporn.tv^
 ||ccmiocw.com^
 ||camwhores.tv^
 ! dead 2026-08-02 ||porn4tube.org^
@@ -1393,7 +1393,7 @@ barely%20legal$all
 ||pornozavr.net^
 ||sexgamefun.com^
 ||tinypussypics.com^
-! dead 2026-09-27 ||bikinierotica.net^
+||bikinierotica.net^
 ||teen-erotica.net^
 ||amateurandreal.com^
 ||maturesex.fun^
@@ -1418,7 +1418,7 @@ barely%20legal$all
 ||fakepussies.org^
 ||vibesyndicate.com^
 ||canadafleshtoy.com^
-||mariatalks.com^
+! dead 2026-11-15 ||mariatalks.com^
 ||awesomespeakers.com^
 ||merryfrolics.com^
 ||fakesmutpussy.com^
@@ -1446,7 +1446,7 @@ barely%20legal$all
 ||mvideos.pro^
 ||hotmoza.mobi^
 ! dead 2026-08-02 ||pornomik.com^
-||fierygaytube.com^
+! dead 2026-11-15 ||fierygaytube.com^
 ! dead 2026-07-26 ||xxgayvideo.com^
 ||gaymes.net^
 ||afiporn.net^
@@ -1498,13 +1498,13 @@ barely%20legal$all
 ||prncdn.com^
 ||beegvideoshd.net^
 ! dead 2026-05-19 ||techmazic.com^
-! dead 2026-10-25 ||ohxxx.net^
+||ohxxx.net^
 ||watchhindiporn2.com^
 ||wildgayporn.com^
 ||teacherporntrends.com^
 ||desipornx.mobi^
 ||stripmovs.com^
-||yespornpls.me^
+! dead 2026-11-15 ||yespornpls.me^
 ||manytubeporn.mobi^
 ||nesaporn.mobi^
 ! dead 2026-05-19 ||porn-rape.com^
@@ -1596,7 +1596,7 @@ barely%20legal$all
 ||sexygirlspics.com^
 ||mainmovs.com^
 ! dead 2026-05-19 ||xxxgirlteens.com^
-||xxporns.com^
+! dead 2026-11-15 ||xxporns.com^
 ||cendresetsang-lefilm.com^
 ||vxxxcdn.net^
 ! dead 2026-09-27 ||malaywap.net^
@@ -1611,7 +1611,7 @@ barely%20legal$all
 ||streamate.icfcdn.com^
 ||livebootycall.com^
 ||mp4porn.mobi^
-||8407kb.com^
+! dead 2026-11-15 ||8407kb.com^
 ! dead 2026-05-19 ||thelivecamgirl.com^
 ||wnude.com^
 ||sexnakedwomen.com^
@@ -1627,11 +1627,11 @@ barely%20legal$all
 ! dead 2026-10-18 ||geraldciolek.pro^
 ||luckystardvd.com^
 ||pornhubxxl.com^
-||nastypregnant.com^
+! dead 2026-11-15 ||nastypregnant.com^
 ||mobilebokep.com^
 ||blautube.com^
 ||sexiframe.com^
-||babecock.xyz^
+! dead 2026-11-15 ||babecock.xyz^
 ||flixurbate.com^
 ||tiktits.com^
 ! dead 2026-05-19 ||myfetishcafe.com^
@@ -1645,17 +1645,17 @@ barely%20legal$all
 ||niceporn.tv^
 ||fullsexmovs.com^
 ||xxxifuck.com^
-||sexmovie.bid^
+! dead 2026-11-15 ||sexmovie.bid^
 ||xxxvideodownload.net^
 ||beeg.day^
 ||youjizz.bond^
 ||adultdeepfakes.com^
 ||pornmega.com^
-! dead 2026-11-08 ||pornhdvideo.net^
+||pornhdvideo.net^
 ||sissythings.com^
 ||podbean.com^
 ||sissyhypnosis.club^
-||sissy24.com^
+! dead 2026-11-15 ||sissy24.com^
 ||see.xxx^
 ||bondagesexporn.com^
 ! dead 2026-05-19 ||bdsmtube.video^
@@ -1712,7 +1712,7 @@ barely%20legal$all
 ||alisextube.com^
 ! dead 2026-05-19 ||mrsworkinggirl.com^
 ||nudevietnam.com^
-||clipshemales.com^
+! dead 2026-11-15 ||clipshemales.com^
 ||leakshemale.com^
 ||glamourhound.com^
 ||anacams.com^
@@ -1765,7 +1765,7 @@ barely%20legal$all
 ||xstarshub.com^
 ||thebussybandit.com^
 ! dead 2026-05-19 ||pornface.net^
-||apornwebsite.com^
+! dead 2026-11-15 ||apornwebsite.com^
 ||myfreeblack.com^
 ! dead 2026-10-04 ||pornmovie69.net^
 ||discretxxx.com^
@@ -1828,7 +1828,7 @@ barely%20legal$all
 ||fapdungeon.com^
 ||thotfox.com^
 ||thotslife.com^
-||thotvids.com^
+! dead 2026-11-15 ||thotvids.com^
 ||nudethot.com^
 ||thotnude.com^
 ||gotanynudes.com^
@@ -1874,7 +1874,7 @@ barely%20legal$all
 ||thisav.com^
 ||asianpornmovies.com^
 ||iyottube.com^
-||sextop1.club^
+! dead 2026-11-15 ||sextop1.club^
 ||kantotin.com^
 ||kantotflix.com^
 ||kaplog.com^
@@ -1888,9 +1888,9 @@ barely%20legal$all
 ||kichduc.cc^
 ||littleasians.com^
 ||javquick.com^
-! dead 2026-09-27 ||asianhotties.net^
+||asianhotties.net^
 ||jezebelcams.com^
-||indsex.in^
+! dead 2026-11-15 ||indsex.in^
 ||asianal.xyz^
 ||stepfamilyporn.xyz^
 ||realbbc.xyz^
@@ -1988,7 +1988,7 @@ barely%20legal$all
 ||hornyasf.com^
 ||icuminside.com^
 ||tittykings.com^
-||lezvids.com^
+! dead 2026-11-15 ||lezvids.com^
 ||kylespornguide.com^
 ||amaporn.com^
 ||ixiporn.com^
@@ -2102,14 +2102,14 @@ barely%20legal$all
 ||sos.xxx^
 ||xvideonovinha.com^
 ||xvideostravestis.net^
-||in35.com^
+! dead 2026-11-15 ||in35.com^
 ||kainpopoy.com^
 ||porn-cosplay.com^
 ! dead 2026-05-19 ||fapadult.com^
 ||latinosexe.com^
 ||pornvideoshd.online^
 ||yoosexy.com^
-! dead 2026-09-27 ||indianporn365.net^
+||indianporn365.net^
 ||skinnyfuckfuck.com^
 ||xxxbolivianas.com^
 ||xxxpapa.com^
@@ -2132,12 +2132,12 @@ barely%20legal$all
 ||impregnationporn.com^
 ||allxhentai.com^
 ||caiunowhats.com.br^
-! dead 2026-09-13 ||nudesnaweb.com.br^
+||nudesnaweb.com.br^
 ||pornobrasil.org^
 ||hardcoresex.me^
 ||glavmatures.com^
 ||hellagoodporn.com^
-||fuckteen18.com^
+! dead 2026-11-15 ||fuckteen18.com^
 ||camslutshows.com^
 ||hornybutt.com^
 ||familysexporn.com^
@@ -2302,7 +2302,7 @@ barely%20legal$all
 ||hotcandyland.com^
 ||gamcoree.com^
 ||adultsexgame.biz^
-||bigtopsites.com^
+! dead 2026-11-15 ||bigtopsites.com^
 ||top100sexgames.com^
 ||topadultgames.biz^
 ||topcartoonsites.com^
@@ -2431,7 +2431,7 @@ barely%20legal$all
 ||manhuntdaily.com^
 ||manhunt.net^
 ||fleshbot.com^
-! dead 2026-11-08 ||nsfw.exchange^
+||nsfw.exchange^
 ||queerclick.com^
 ||queermenow.net^
 ||queerty.com^
@@ -2490,7 +2490,7 @@ barely%20legal$all
 ||adultsiteranking.com^
 ||join-hitzefrei.com^
 ||taincash.com^
-||actoferotica.com^
+! dead 2026-11-15 ||actoferotica.com^
 ||nubilesunscripted.com^
 ||seemygf.com^
 ||asshandlers.com^
@@ -2552,7 +2552,7 @@ barely%20legal$all
 ||bigtitsteen.net^
 ||justnudepic.com^
 ||amateurpics.xyz^
-||xmilfs.xyz^
+! dead 2026-11-15 ||xmilfs.xyz^
 ||ultrafappers.com^
 ||zoompussy.com^
 ||transangelsnetwork.com^
@@ -2579,7 +2579,7 @@ barely%20legal$all
 ||private-sex-tapes.com^
 ||bigcocker.com^
 ||nudebeachpussy.com^
-||xvideosmega.com^
+! dead 2026-11-15 ||xvideosmega.com^
 ||girlfriendvids.net^
 ||homemadefucktube.com^
 ||sexycandidteens.com^
@@ -2667,7 +2667,7 @@ barely%20legal$all
 ||teen-porn-videos.com^
 ||artoferotica.info^
 ||realnovice.com^
-||adult-home-videos.com^
+! dead 2026-11-15 ||adult-home-videos.com^
 ||littleteenporn.com^
 ||nudistplay.com^
 ||losttube.com^
@@ -2675,7 +2675,7 @@ barely%20legal$all
 ||sexpornxnxx.com^
 ||adultvideotop.com^
 ||kittyporntube.com^
-||darkcategories.com^
+! dead 2026-11-15 ||darkcategories.com^
 ||therapyporn.com^
 ||1teenporn.com^
 ||wantedmovies.com^
@@ -2763,14 +2763,14 @@ barely%20legal$all
 ||perved.org^
 ||hd-xxx.me^
 ||booru.eu^
-||pornchil.com^
+! dead 2026-11-15 ||pornchil.com^
 ||sexei.net^
 ||safefreepornsites.com^
 ||familyfucktube.com^
 ||hotporncloud.com^
 ||pure-mature.org^
 ||sexy-nude-girls.info^
-! dead 2026-09-27 ||uscene.net^
+||uscene.net^
 ||toplist.raidrush.ws^
 ||sukkisukki.com^
 ||porncrash.com^
@@ -2795,7 +2795,7 @@ barely%20legal$all
 ||sex-movies.biz^
 ||8teenz.info^
 ||ohsexotube.com^
-||onlyhomemadeanal.com^
+! dead 2026-11-15 ||onlyhomemadeanal.com^
 ||truebeachporn.com^
 ||hotcumporn.com^
 ||24porn.club^
@@ -2822,7 +2822,7 @@ barely%20legal$all
 ||elog-ch.com^
 ||85tube.com^
 ||freepornfull.com^
-! dead 2026-09-27 ||ac-pink.net^
+||ac-pink.net^
 ||adult-gazou.me^
 ||magamagan.com^
 ||mandou.info^
@@ -2859,9 +2859,9 @@ barely%20legal$all
 ! dead 2026-05-19 ||vip-xxxx.com^
 ! dead 2026-05-19 ||free-porn-fap.com^
 ||newxnxn.com^
-||xvideos-fuck.com^
+! dead 2026-11-15 ||xvideos-fuck.com^
 ||hot-xnxx-videos.com^
-||xxxxflix.com^
+! dead 2026-11-15 ||xxxxflix.com^
 ||bokepvidz.com^
 ||xxxcaine.com^
 ||fuck-xxx-movies.com^
@@ -2896,7 +2896,7 @@ barely%20legal$all
 ||yesporn.vip^
 ||qqqporn.com^
 ||familynudism.fun^
-||sexycandidasses.com^
+! dead 2026-11-15 ||sexycandidasses.com^
 ||beegnow.com^
 ||hdhole.com^
 ||indecentvideos.com^
@@ -2907,10 +2907,10 @@ barely%20legal$all
 ! dead 2026-05-19 ||3dhentaihaven.com^
 ! dead 2026-07-26 ||acompanhantes-curitiba.com^
 ! dead 2026-10-25 ||acompanhantesagora.com.br^
-! dead 2026-10-11 ||acompanhanteslisboa.net^
+||acompanhanteslisboa.net^
 ||acompanhantesnaweb.com.br^
 ! dead 2026-05-19 ||acompanhantesrs.com.br^
-||acsexdolls.com^
+! dead 2026-11-15 ||acsexdolls.com^
 ||agregadordelink.com.br^
 ! dead 2026-05-19 ||agrupalinks.com^
 ||amadorasafada.com^
@@ -2941,7 +2941,7 @@ barely%20legal$all
 ||cruel-furies.com^
 ||cumgloryhole.com^
 ||danovinha.com^
-||deolhonamala.com^
+! dead 2026-11-15 ||deolhonamala.com^
 ||dezyred.com^
 ||dirtylivesex.net^
 ! dead 2026-08-16 ||efagion.com^
@@ -3034,19 +3034,19 @@ barely%20legal$all
 ||sexovideos.blog.br^
 ||sexquaylen123.com^
 ||sexsex1.com^
-||sexxxlife.com^
+! dead 2026-11-15 ||sexxxlife.com^
 ||sexylady-brasil.com^
 ||sexyvideosporno.com^
 ||sisterstepmom-incest.xyz^
 ||siteadulto.com^
-||sobeldades.com.br^
+! dead 2026-11-15 ||sobeldades.com.br^
 ||sotemnovinhas.com^
 ||sovideosamadores.com^
 ||spencontro.com.br^
 ||sweetscouples.com^
 ||teenager247.com^
 ||teensloveanal.com^
-! dead 2026-09-27 ||tettediferro.net^
+||tettediferro.net^
 ||themodels.com.br^
 ||trikepatrol.com^
 ||tubent.com^
@@ -3270,7 +3270,7 @@ barely%20legal$all
 ||tinhduc.org^
 ||hentairider.com^
 ||xnxx2.info^
-! dead 2026-09-27 ||rule34porn.net^
+||rule34porn.net^
 ||hot-cartoon.com^
 ||pheonix.money^
 ||xvdeos1.com^
@@ -3302,7 +3302,7 @@ barely%20legal$all
 ||thepornlinks.com^
 ||bestjavporn.com^
 ||pornbl.com^
-||javsts.com^
+! dead 2026-11-15 ||javsts.com^
 ||jav.guru^
 ||ijavhd.com^
 ||javdragon.com^
@@ -3999,7 +3999,7 @@ barely%20legal$all
 ||nudecollect.com^
 ||watchmynudes.com^
 ||maudsuicide.tumblr.com^
-||redbust.com^
+! dead 2026-11-15 ||redbust.com^
 ||cumception.com^
 ||heinleincontest.info^
 ||rabbitsfun.com^
@@ -4024,7 +4024,7 @@ barely%20legal$all
 ||arabiandicks.com^
 ||manplay.com^
 ||smoothgayporn.com^
-||xxxtubelove.com^
+! dead 2026-11-15 ||xxxtubelove.com^
 ! dead 2026-05-19 ||bigarabcock.com^
 ||ifl-porn.com^
 ||thepornlist.com^
@@ -4758,7 +4758,7 @@ barely%20legal$all
 ||sissyhypno.com^
 ||icetranny.com^
 ||iamsissy.com^
-||ph-static.com^
+! dead 2026-11-15 ||ph-static.com^
 ||xxxbule.com^
 ||toppornsites.com^
 ||megapornfreehd.com^
@@ -4774,7 +4774,7 @@ barely%20legal$all
 ||asianxxxmovs.com^
 ! dead 2026-05-19 ||classymomsex.com^
 ! dead 2026-05-19 ||cosplaycutegirls.com^
-||e3regenesis.com^
+! dead 2026-11-15 ||e3regenesis.com^
 ! dead 2026-05-19 ||freeporngays.com^
 ||longblacksex.com^
 ||nudemomxxx.com^
@@ -4797,7 +4797,7 @@ barely%20legal$all
 ||elizabethcalimente.com^
 ||goldlesbiantube.com^
 ||shinyjapaneseporn.com^
-||blackxxxclips.com^
+! dead 2026-11-15 ||blackxxxclips.com^
 ! dead 2026-05-19 ||deepasiansex.com^
 ||ebonyxxxfuck.com^
 ! dead 2026-05-19 ||fantasticyoungporn.com^
@@ -4842,7 +4842,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||camilavillalobos.com^
 ||asswoman.com^
 ! dead 2026-05-19 ||cassiemaven.com^
-||porn7gifs.com^
+! dead 2026-11-15 ||porn7gifs.com^
 ||porndata888.com^
 ! dead 2026-05-19 ||meteo123.net^
 ! dead 2026-05-19 ||sexybabeworld.org^
@@ -4877,7 +4877,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||blackstarlet.com^
 ! dead 2026-05-19 ||blackteenstube.net^
 ! dead 2026-05-19 ||bustyblackporn.com^
-! dead 2026-11-08 ||celeb-porn.us^
+||celeb-porn.us^
 ! dead 2026-05-19 ||celeb4nude.com^
 ||celebmatrix.com^
 ! dead 2026-05-19 ||celebnetwork.biz^
@@ -4903,7 +4903,7 @@ barely%20legal$all
 ||ghettopearls.com^
 ! dead 2026-05-19 ||girlsaged.com^
 ! dead 2026-05-19 ||girlsnudes.net^
-! dead 2026-09-27 ||hassex.net^
+||hassex.net^
 ! dead 2026-05-19 ||lesbiansblack.net^
 ! dead 2026-05-19 ||lesbiansfree.net^
 ! dead 2026-05-19 ||lesbiansgalleries.org^
@@ -4939,7 +4939,7 @@ barely%20legal$all
 ||viewmature.com^
 ||vintage4porn.com^
 ! dead 2026-05-19 ||vintage4tube.com^
-||vintagejizz.com^
+! dead 2026-11-15 ||vintagejizz.com^
 ! dead 2026-05-19 ||youngnakedgirl.org^
 ! dead 2026-05-19 ||youngteennude.net^
 ||yourblacks.com^
@@ -4957,7 +4957,7 @@ barely%20legal$all
 ||wildhardsex.com^
 ||xvideo.run^
 ||adulttrade.net^
-! dead 2026-11-08 ||you-porn.net^
+||you-porn.net^
 ||gayboysporn.net^
 ||rapelust.com^
 ||transdelight.com^
@@ -4992,7 +4992,7 @@ barely%20legal$all
 ||ipornpics.com^
 ||pornpics.de^
 ||gayguyspics.telrock.org^
-||pornogirlfriend.com^
+! dead 2026-11-15 ||pornogirlfriend.com^
 ||videoprikoly.org^
 ||fucktubeclub.com^
 ||xxntube.com^
@@ -5022,9 +5022,9 @@ barely%20legal$all
 ! dead 2026-05-19 ||yourhealthykangenwater.com^
 ! dead 2026-05-19 ||asiangirlsmovies.com^
 ||stripvidz.net^
-! dead 2026-09-27 ||tonsofporn.net^
-||welovepantyhose.com^
-||passionvidz.com^
+||tonsofporn.net^
+! dead 2026-11-15 ||welovepantyhose.com^
+! dead 2026-11-15 ||passionvidz.com^
 ||gaming-porn.com^
 ||animeporngif.com^
 ! dead 2026-07-26 ||uncensoredhentaigif.com^
@@ -5067,7 +5067,7 @@ barely%20legal$all
 ||find-me-sex.com^
 ||redir2fuck.com^
 ||lezsexmovies.com^
-||homemadepornhq.com^
+! dead 2026-11-15 ||homemadepornhq.com^
 ! dead 2026-08-09 ||wardsixforpaul.com^
 ! dead 2026-05-19 ||pussy-media.com^
 ||mumuporn.mobi^
@@ -5118,14 +5118,14 @@ barely%20legal$all
 ||onlyfans.com^
 ||movieazza.com^
 ||sextapeplus.com^
-||fuckcelebrity.com^
+! dead 2026-11-15 ||fuckcelebrity.com^
 ! dead 2026-09-27 ||porn-leak.com^
 ! dead 2026-10-04 ||sexysextape.com^
 ||thothub.vip^
 ||celebsnews.org^
 ||scandalplanet.com^
 ||kanakox.com^
-||xnxx06.com^
+! dead 2026-11-15 ||xnxx06.com^
 ||forcedporn.xyz^
 ||nudohub.com^
 ||leakhive.com^
@@ -5146,7 +5146,7 @@ barely%20legal$all
 ||nude-and-famous.com^
 ||dni-tango.eu^
 ! dead 2026-08-02 ||thefappening2021.com^
-||thisisnude.com^
+! dead 2026-11-15 ||thisisnude.com^
 ||sexdug.com^
 ||porngrounds.com^
 ||sexclipx.com^
@@ -5159,7 +5159,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||scuw.org^
 ! dead 2026-05-19 ||thehotstars.com^
 ||fappeninghd.com^
-||xnudecelebrities.com^
+! dead 2026-11-15 ||xnudecelebrities.com^
 ||upicsz.com^
 ||gayhub.mobi^
 ||iloopit.net^
@@ -5190,7 +5190,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||inadequateinadmissibleoblige.com^
 ! dead 2026-05-19 ||plainmarshyaltered.com^
 ! dead 2026-05-19 ||pornpic.biz^
-||leakedindiancelebs.com^
+! dead 2026-11-15 ||leakedindiancelebs.com^
 ||porn-party.com^
 ||ohfree.net^
 ||kikibobo.com^
@@ -5219,7 +5219,7 @@ barely%20legal$all
 ||fantasti.cc^
 ! dead 2026-05-19 ||sexynudesreview.com^
 ! dead 2026-05-19 ||sexclips.pro^
-||cumonprintedpics.com^
+! dead 2026-11-15 ||cumonprintedpics.com^
 ||theslutbay.com^
 ||onlyfaps.club^
 ||leakstorage.com^
@@ -5311,7 +5311,7 @@ barely%20legal$all
 ||naiadsystems.com^
 ||xcdnpro.com^
 ||skyprivate.com^
-! dead 2026-11-08 ||camshq.info^
+||camshq.info^
 ||porngals4.com^
 ||letmejerk.com^
 ||eroticbeauties.net^
@@ -5334,7 +5334,7 @@ barely%20legal$all
 ||gaypornium.com^
 ||18nakedboys.com^
 ||diablotube.mobi^
-! dead 2026-11-08 ||girlsdoingporn.net^
+||girlsdoingporn.net^
 ||bravosex.mobi^
 ||elporno.mobi^
 ! dead 2026-05-19 ||howtoinspain.com^
@@ -5353,10 +5353,10 @@ barely%20legal$all
 ! dead 2026-08-02 ||sanluisobispounitarianuniversalists.org^
 ! dead 2026-05-19 ||xxxgrip.com^
 ||dunato.mobi^
-||freshfromthequarry.com^
+! dead 2026-11-15 ||freshfromthequarry.com^
 ! dead 2026-05-19 ||beverlyhillsscreenplaycontest.com^
 ||chickiporn.com^
-||porn669.com^
+! dead 2026-11-15 ||porn669.com^
 ||xxxindianfilms.pro^
 ||yougotporn.com^
 ||xxxbs.com^
@@ -5440,7 +5440,7 @@ barely%20legal$all
 ||familysexmassage.com^
 ||porn4k.to^
 ||kinkclassic.com^
-||recklessinmiami.com^
+! dead 2026-11-15 ||recklessinmiami.com^
 ||thescattube.com^
 ||ballbustingtube.com^
 ||domporn.net^
@@ -5565,7 +5565,7 @@ barely%20legal$all
 ||virtualtaboo.com^
 ||xxxpregnantmovies.com^
 ||privateblack.com^
-||yavtube.com^
+! dead 2026-11-15 ||yavtube.com^
 ||ultimatesurrender.com^
 ||adultonlineplay.com^
 ||eroticmonkey.ch^
@@ -5579,7 +5579,7 @@ barely%20legal$all
 ||pornbimbo.com^
 ||eroticatale.com^
 ||extreme-board.com^
-||lesbianscatgirls.net^
+! dead 2026-11-15 ||lesbianscatgirls.net^
 ||bethecuck.com^
 ||adultfriendfinder.com^
 ||milftugs.com^
@@ -5627,7 +5627,7 @@ barely%20legal$all
 ||hornygamer.com^
 ||tabooheat.com^
 ||4kcfnm.com^
-||girlsdelhiescorts.com^
+! dead 2026-11-15 ||girlsdelhiescorts.com^
 ||keep2porn.com^
 ||join.dreamtranny.com^
 ||hentaibedta.net^
@@ -5681,7 +5681,7 @@ barely%20legal$all
 ||pure-bbw.com^
 ||erotichdworld.com^
 ||czechvrfetish.com^
-||firstpetite.com^
+! dead 2026-11-15 ||firstpetite.com^
 ||vrlatina.com^
 ||porndig.com^
 ||sexualdisgrace.com^
@@ -5825,7 +5825,7 @@ barely%20legal$all
 ||bruceandmorgan.net^
 ||cuckold-chastity-belt-stories.com^
 ||exposedlatinas.com^
-||youngheaven.com^
+! dead 2026-11-15 ||youngheaven.com^
 ||pornfetishforum.com^
 ||doujinreader.com^
 ||perverttube.com^
@@ -5842,7 +5842,7 @@ barely%20legal$all
 ||fostertapes.com^
 ||teachmefisting.com^
 ||fpo.xxx^
-||3dsexvilla.com^
+! dead 2026-11-15 ||3dsexvilla.com^
 ||fapdick.net^
 ||privatecasting-x.com^
 ||partybukkake.com^
@@ -6139,9 +6139,9 @@ barely%20legal$all
 ||nurumassage.com^
 ||cuckold.pro^
 ||yesfather.com^
-! dead 2026-09-27 ||cuckoldspace.net^
+||cuckoldspace.net^
 ||pussysaga.com^
-||blacktrannynow.com^
+! dead 2026-11-15 ||blacktrannynow.com^
 ||hentaivr.net^
 ||thenewgirlspooping.com^
 ||puremature.com^
@@ -6258,7 +6258,7 @@ barely%20legal$all
 ||missax.com^
 ||dontbreakme.com^
 ||teenyblack.com^
-! dead 2026-05-19 ||makemytripmood.club^
+||makemytripmood.club^
 ||bicollegefucks.com^
 ! dead 2026-05-19 ||escortserviceinmanali.com^
 ||wpwmax.com^
@@ -6305,7 +6305,7 @@ barely%20legal$all
 ||rawattack.com^
 ||puritanas.com^
 ||mustjav.com^
-! dead 2026-09-27 ||bejav.net^
+||bejav.net^
 ||massagesins.com^
 ||schoolpov.com^
 ||sexandsubmission.com^
@@ -6356,7 +6356,7 @@ barely%20legal$all
 ! dead 2026-05-19 ||manga.adult^
 ||wetpussygames.com^
 ||bangbus.com^
-! dead 2026-09-20 ||spankjizz.com^
+||spankjizz.com^
 ||javcl.com^
 ||stockingsvr.com^
 ||fuktxxx.com^
@@ -6433,7 +6433,7 @@ barely%20legal$all
 ||femalewrestlingchannel.com^
 ||bbw-chan.nl^
 ||gamcore.com^
-||arabgfvideos.com^
+! dead 2026-11-15 ||arabgfvideos.com^
 ||strictlyhands.com^
 ||minimuff.com^
 ||babestare.com^
@@ -6509,7 +6509,7 @@ barely%20legal$all
 ||oyeloca.com^
 ||petite18.com^
 ||echangenudes.com^
-||pooalexa.com^
+! dead 2026-11-15 ||pooalexa.com^
 ||freebdsmxxx.org^
 ||cuckhunter.com^
 ||myvintageporn.com^
@@ -6583,7 +6583,7 @@ barely%20legal$all
 ||hidefporn.ws^
 ||bisexualmantube.com^
 ||bbwbaker.com^
-||animephile.com^
+! dead 2026-11-15 ||animephile.com^
 ||transfeet.com^
 ||japanlust.com^
 ||seemyporn.com^
@@ -6749,7 +6749,7 @@ barely%20legal$all
 ||theleakbay.com^
 ||vintagemags.org^
 ||thepornblender.com^
-||watchjavonline.com^
+! dead 2026-11-15 ||watchjavonline.com^
 ||hentairules.com^
 ||publicdisgrace.com^
 ||stmackenzies.com^
@@ -6806,7 +6806,7 @@ barely%20legal$all
 ||scatsite.com^
 ||spankedanddiapered.com^
 ||povd.com^
-! dead 2026-09-27 ||naughty-exposures.net^
+||naughty-exposures.net^
 ||footfetishdaily.com^
 ||babesnetwork.com^
 ||sexart.com^
@@ -6873,7 +6873,7 @@ barely%20legal$all
 ||cuckoldsforum.com^
 ||my18pass.com^
 ||pervclips.com^
-||tbplcam.com^
+! dead 2026-11-15 ||tbplcam.com^
 ||bimbolive.com^
 ||vivpsn.com^
 ||vivatube.com^
@@ -6908,7 +6908,7 @@ barely%20legal$all
 ||cartoonpornvideos.com^
 ||verhentai.top^
 ||freeanimehentai.net^
-||hentaidude.com^
+! dead 2026-11-15 ||hentaidude.com^
 ||nhentai.net^
 ||ttcache.com^
 ||ixxx.com^
@@ -7016,8 +7016,8 @@ barely%20legal$all
 ||flixcdn.com^
 ||xhcdn.com^
 ||homemoviestube.com^
-||motherless.com^
-||motherlessmedia.com^
+! dead 2026-11-15 ||motherless.com^
+! dead 2026-11-15 ||motherlessmedia.com^
 ||faphdporn.com^
 ||txxx.com^
 ||deflowered.net^
