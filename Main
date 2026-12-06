@@ -3,7 +3,7 @@
 ! Description: An adblock list which blocks ads, trackers, malware, fake sites, and other online annoyances.
 ! Homepage: https://github.com/NyeUsr/Blacklist/
 ! Expires: 8 hours
-! Version: 148N-1563
+! Version: 149N-1563
 
 ! Resources to help you better understand filter lists --------------
 ! Ublock Origin Static Filter Syntax                                |
@@ -640,7 +640,7 @@ www.google.com#@#+js(trusted-set-cookie, SOCS, CAISNQgQEitib3FfaWRlbnRpdHlmcm9ud
 ::1 nationalfile.com$badfilter
 *://*.nationalfile.com/*$badfilter
 !#endif
-! dead 2026-11-15 ||christiansfortruth.com^$badfilter
+||christiansfortruth.com^$badfilter
 ||log2.musical.ly^$badfilter
 ||ksibradio.com^$badfilter
 ||theplatform.com^$badfilter
@@ -935,7 +935,7 @@ http://twitcount.com$3p
 ! dead 2026-08-16 ||cigevo.uno^
 ! dead 2026-08-02 ||aycrxa.com^
 ||ndmdhs.com^
-! dead 2026-09-27 ||ausoafab.net^
+||ausoafab.net^
 ! dead 2026-11-22 ||soumehoo.net^
 ||keewoach.net^
 ||itskiddoan.club^
@@ -1030,7 +1030,7 @@ http://twitcount.com$3p
 ||nt-npltfpro.com^
 ||sepyebonstrome.com^
 ! dead 2026-11-22 ||vaikijie.net^
-! dead 2026-11-15 ||historicalcargo.com^
+||historicalcargo.com^
 ||offergate-apps-download9.com^
 ||chefishoani.com^
 ||amunfezanttor.com^
@@ -1048,7 +1048,7 @@ http://twitcount.com$3p
 ||hoggetforfend.com^
 ||matomo.openstreetmap.org^
 ||xyz^$domain=comedyshow.to
-! dead 2026-11-15 ||adpilot.com^
+||adpilot.com^
 ||ajxx98.online^
 ||plarimocl.com^
 ||cvastico.com^
@@ -1073,7 +1073,7 @@ http://twitcount.com$3p
 ||eabids.com^
 ||pemsrv.com^
 ||gekso.xyz^
-! dead 2026-11-22 ||bawixi.xyz^
+||bawixi.xyz^
 ||bestzba.com^
 ||mshago.com^
 ||xanalytics.vip^
@@ -1127,7 +1127,7 @@ http://twitcount.com$3p
 ||imghst-de.com^
 ||ujscdn.com^
 ||xlirdr.com^
-! dead 2026-09-20 ||latestdatingoffers.com^
+||latestdatingoffers.com^
 ||trafficnetwork.xyz^
 ||phanu-swc.com^
 ||x7r3mk6ldr.com^
@@ -1148,7 +1148,7 @@ http://twitcount.com$3p
 ||datingtopia.com^
 ||bigjoynow.com^
 ||push-dt.fcdn.info^
-! dead 2026-11-15 ||brostraffic.com^
+||brostraffic.com^
 ||cdnloadsqgzg.web.app^
 ||revanced.org^
 ||revanced.io^
@@ -1411,8 +1411,8 @@ http://twitcount.com$3p
 .xyz$third-party,domain=watchcartoononline.bz
 ||ingest.make.rvohealth.com^
 ||ontosocietyweary.com^
-! dead 2026-11-22 ||amesgraduatel.xyz^
-! dead 2026-11-15 ||messenger-notify.xyz^
+||amesgraduatel.xyz^
+||messenger-notify.xyz^
 ||shouldthinkhim.com^
 ||predictiondexchange.com^
 ||cleaner-updater.com^
@@ -1459,7 +1459,7 @@ http://twitcount.com$3p
 ||highrevenuegate.com^
 ! dead 2026-08-23 ||sweetadults.date^
 ! dead 2026-11-15 ||plotil.com^
-! dead 2026-11-15 ||forlumineoner.com^
+||forlumineoner.com^
 ||usjbwvtqwv.com^
 ! dead 2026-11-15 ||duta168.buzz^
 ||thingrealtape.com^
@@ -1502,7 +1502,7 @@ http://twitcount.com$3p
 ||fnbauniukvi.com^
 ||fpcdn.io^
 ||fptls.com^
-! dead 2026-11-22 ||gloaphoo.net^
+||gloaphoo.net^
 ||hhbypdoecp.com^
 ||lwonclbench.com^
 ||qlfqkjluvz.com^
@@ -1582,14 +1582,14 @@ http://twitcount.com$3p
 ||kektds.com^$popup,popunder
 ||onclickperformance.com^$popup,popunder
 ||trackints.com^$popup,popunder
-! dead 2026-11-15 ||rndskittytor.com^$popup,popunder
-! dead 2026-11-15 ||thaudray.com^$popup,popunder
+||rndskittytor.com^$popup,popunder
+||thaudray.com^$popup,popunder
 ||logs.datadoghq.com^$3p
 ||itnuzleafan.com^$popup,popunder
 ||ip-api.com^$3p
 ||dartsearch.net^$popup
 ||dmca.com^$3p
-! dead 2026-09-27 ||nessainy.net^$popup,popunder
+||nessainy.net^$popup,popunder
 ||optnx.com^$popup,popunder
 ||trafficjunky.net^$popup,popunder
 ||placeholder.com^$3p
@@ -1611,7 +1611,7 @@ http://twitcount.com$3p
 ||rhetoricalloss.com^
 ||chat-gpt.org^
 ||notix.io^
-! dead 2026-11-15 ||orchestracrab.com^
+||orchestracrab.com^
 ||revampcdn.com^
 ||affilimate.io^
 ||goadserver.com^
@@ -1619,11 +1619,11 @@ http://twitcount.com$3p
 ||goasrv.com^
 ||kgdvs9ov3l2aasw4nuts.com^
 ||atableofcup.com^
-! dead 2026-11-15 ||chatgpt-pc.com^
+||chatgpt-pc.com^
 ||omzylhvhwp.com^
 ||xfwblpomxc.com^
 ||xdiwbc.com^
-! dead 2026-11-22 ||zatnoh.com^
+||zatnoh.com^
 ||yourgoads.com^
 ||fouanalytics.com^
 ||midas-tracker.hellay.net^
@@ -1688,7 +1688,7 @@ http://twitcount.com$3p
 ||1xbtc.io^
 ||2bp.blogspot.com^
 ||2ch.net^
-! dead 2026-11-15 ||2cnjuh34jbman.com^
+||2cnjuh34jbman.com^
 ||2cobrowse.com^
 ||2-dot-mod-ads-dot-house-ads-server.appspot.com^
 ||2easydroid.com^
@@ -1739,7 +1739,7 @@ http://twitcount.com$3p
 ||4ur.click^
 ||4web.cz^
 ||4wmarketplace.com^
-! dead 2026-11-15 ||4wnet.com^
+||4wnet.com^
 ||4wnetwork.com^
 ||5ch.net^
 ||5eb.cc^
@@ -1762,7 +1762,7 @@ http://twitcount.com$3p
 ||7offers.ru^
 ||7pat.com^
 ||7proof.com^
-! dead 2026-11-15 ||7search.com^
+||7search.com^
 ||7sultans.com^
 ||7w.ro^
 ||7wen.cn^
@@ -1823,7 +1823,7 @@ http://twitcount.com$3p
 ||99counters.com^
 ||99pps.com^
 ||101com.com^
-! dead 2026-11-15 ||101order.com^
+||101order.com^
 ||103bees.com^
 ||123ads.nl^
 ||123advertising.nl^
@@ -1852,7 +1852,7 @@ http://twitcount.com$3p
 ||192.com^
 ||200summit.com^
 ||200wordsaday.com^
-! dead 2026-11-15 ||206ads.com^
+||206ads.com^
 ||207.net^
 ||247.ai^
 ||247-inc.com^
@@ -1875,7 +1875,7 @@ http://twitcount.com$3p
 ||411.appriver.com^
 ! dead 2026-08-02 ||0419f.com^
 ||420yolo.com^
-! dead 2026-11-22 ||0446.org^
+||0446.org^
 ! dead 2026-08-09 ||0452ddh.com^
 ||0459js.com^
 ||0472js.com^
@@ -1902,7 +1902,7 @@ http://twitcount.com$3p
 ||0595fushi.cn^
 ||0618.cn^
 ||0629.123unlock.nl^
-! dead 2026-11-15 ||0632qyw.com^
+||0632qyw.com^
 ||0633.ru^
 ||0668.com^
 ||668dg.casino^
@@ -1913,7 +1913,7 @@ http://twitcount.com$3p
 ||911.cc^
 ||0914.global.ssl.fastly.net^
 ||941adu.com^
-! dead 2026-11-08 ||1000click.ir^
+||1000click.ir^
 ||1000mercis.com^
 ||1010data.com^
 ||1100ad.com^
@@ -1927,7 +1927,7 @@ http://twitcount.com$3p
 ||5293.com^
 ||05916.com^
 ||06362.com^
-! dead 2026-11-22 ||6604.org^
+||6604.org^
 ||6789.net^
 ||9377aa.com^
 ||9377co.com^
@@ -1951,7 +1951,7 @@ http://twitcount.com$3p
 ||05673138.com^
 ! dead 2026-10-11 ||6612151.cn^
 ||06663138.com^
-! dead 2026-11-15 ||28365-365.com^
+||28365-365.com^
 ||039574501.com^
 ||047617855.superu2.com^
 ||047688888.com^
@@ -1993,7 +1993,7 @@ http://twitcount.com$3p
 ||abeagle-public.buzzfeed.com^
 ||abetterweb.mobi^
 ||abetterweb.org^
-! dead 2026-11-15 ||abgligarchan.com^
+||abgligarchan.com^
 ||ablsrv.com^
 ||ably.io^
 ||ably-realtime.com^
@@ -2063,7 +2063,7 @@ http://twitcount.com$3p
 ||acuityads.com^
 ||acuityplatform.com^
 ! dead 2026-08-16 ||acxiomapac.com^
-! dead 2026-11-15 ||acxiom-online.com^
+||acxiom-online.com^
 ||acz.cz^
 ||ad1.ru^
 ||ad1data.com^
@@ -2174,7 +2174,7 @@ http://twitcount.com$3p
 ||adbank.network^
 ||adbard.net^
 ||adbasket.net^
-! dead 2026-11-15 ||ad-bay.com^
+||ad-bay.com^
 ||adbetclickin.pink^
 ||adbetnet.com^
 ||adbitty.com^
@@ -2232,7 +2232,7 @@ http://twitcount.com$3p
 ||adclick.lv^
 ||adclick.stuff.co.nz^
 ||adclickbyte.com^
-! dead 2026-11-15 ||ad-clicks.com^
+||ad-clicks.com^
 ||adclicks.io^
 ! dead 2026-11-22 ||adclixx.net^
 ||adclk.com^
@@ -2276,7 +2276,7 @@ http://twitcount.com$3p
 ! dead 2026-11-22 ||addurl.nu^
 ||adeanalysis.com^
 ||adecn.com^
-! dead 2026-10-11 ||adecorp.co.kr^
+||adecorp.co.kr^
 ||adeimptrck.com^
 ||adelement.com^
 ||adelphic.com^
@@ -2330,7 +2330,7 @@ http://twitcount.com$3p
 ||adgitize.com^
 ||adglare.com^
 ||adglare.net^
-! dead 2026-11-15 ||adgoto.com^
+||adgoto.com^
 ||adgridwork.com^
 ||adgroups.com^
 ||ad-groups.com^
@@ -2342,7 +2342,7 @@ http://twitcount.com$3p
 ||adhese.be^
 ||adhese.com^
 ||adhigh.net^
-! dead 2026-11-22 ||adhitzads.com^
+||adhitzads.com^
 ! dead 2026-08-23 ||adhoc4.net^
 ||adhood.com^
 ||ad-host.com^
@@ -2351,7 +2351,7 @@ http://twitcount.com$3p
 ||adhslx.com^
 ||adikteev.com^
 ||adiktivebanners.b-cdn.net^
-! dead 2026-11-15 ||adiktivebanners.com^
+||adiktivebanners.com^
 ||adimage.guardian.co.uk^
 ||adimages.been.com^
 ||adimages.carsoup.com^
@@ -2447,7 +2447,7 @@ http://twitcount.com$3p
 ||admeld.com^
 ||adme-net.com^
 ||admeridianads.com^
-! dead 2026-11-15 ||admeta.com^
+||admeta.com^
 ||admetrica.ru^
 ||admetrics.io^
 ||admetricspro.com^
@@ -2498,7 +2498,7 @@ http://twitcount.com$3p
 ||adnetwork.net^
 ||adnetwork.vn^
 ||adnetworkperformance.com^
-! dead 2026-11-15 ||adnety.com^
+||adnety.com^
 ||ad-nex.com^
 ||adnexus.net^
 ||adnium.com^
@@ -2560,7 +2560,7 @@ http://twitcount.com$3p
 ||adprofile.net^
 ||adprotect.net^
 ||adpushup.com^
-! dead 2026-11-15 ||adpv.com^
+||adpv.com^
 ||adpxl.co^
 ||adquality.ch^
 ||adrazzi.com^
@@ -2577,7 +2577,7 @@ http://twitcount.com$3p
 ||adrev.com^
 ||adrev.net^
 ||adrevolver.com^
-! dead 2026-11-15 ||adrevservice.com^
+||adrevservice.com^
 ||adright.co^
 ||adright.com^
 ||adrime.com^
@@ -2752,7 +2752,7 @@ http://twitcount.com$3p
 ||ads.tattermedia.com^
 ||ads.timesunion.com^
 ||ads.twitter.com^
-||ads.unity3d.com^
+! dead 2026-12-06 ||ads.unity3d.com^
 ||ads.vaguthu.mv^
 ||ads.viber.com^
 ||ads.wineenthusiast.com^
@@ -2822,7 +2822,7 @@ http://twitcount.com$3p
 ||adsfs.oppomobile.com^
 ||adshot.de^
 ||adshow.it168.com^
-! dead 2026-11-15 ||adshub1.com^
+||adshub1.com^
 ||ads-icl.googleusercontent.com^
 ||adsinstant.com^
 ||ads-interfaces.sc-cdn.net^
@@ -2859,7 +2859,7 @@ http://twitcount.com$3p
 ||ads-sdk.mattel163.com^
 ||adst.fwdcdn.com^
 ||adstage.io^
-! dead 2026-11-15 ||adstatic.com^
+||adstatic.com^
 ||adsterra.com^
 ||adstime.org^
 ||ad-stir.com^
@@ -2879,11 +2879,11 @@ http://twitcount.com$3p
 ||adswave.co^
 ||adswizz.com^
 ||adsy.me^
-! dead 2026-11-15 ||adsymptotic.com^
+||adsymptotic.com^
 ||ad-sys.com^
 ||adsystem.com^
 ||adsystem.kr^
-! dead 2026-07-26 ||adszx.pro^
+||adszx.pro^
 ||ad-tag.biz^
 ||adtag.sympatico.ca^
 ||adtago.s3.amazonaws.com^
@@ -2918,7 +2918,7 @@ http://twitcount.com$3p
 ||adtrackers.net^
 ||adtracks.biz^
 ||adtraff.com^
-! dead 2026-08-30 ||adtraffic.co^
+||adtraffic.co^
 ||adtrafficpro.info^
 ||adtriage.com^
 ||adtrkr9.com^
@@ -2962,7 +2962,7 @@ http://twitcount.com$3p
 ||advertica.ae^
 ||adverticum.net^
 ||advertio.com^
-! dead 2026-11-15 ||advertiseclick.com^
+||advertiseclick.com^
 ||advertiserpages.com^
 ||advertiserurl.com^
 ||advertising.amazon.com^
@@ -2995,7 +2995,7 @@ http://twitcount.com$3p
 ||advp.apple.com^
 ||advrstcdn.com^
 ||advrts.onelouder.com^
-||advs.hankyung.com^
+! dead 2026-12-06 ||advs.hankyung.com^
 ||advtise.net^
 ||advtise.ru^
 ||adw.sapo.pt^
@@ -3012,20 +3012,20 @@ http://twitcount.com$3p
 ||adxbid.info^
 ||adxcel.com^
 ||adxcel-ec2.com^
-! dead 2026-11-15 ||adxite.com^
+||adxite.com^
 ||adxnexus.com^
 ||adxoo.com^
 ||adxpansion.com^
 ||adxpartner.com^
 ||adxprtz.com^
-! dead 2026-11-15 ||adxxx.com^
+||adxxx.com^
 ||adyou.co^
 ||adyou.me^
 ||adyoulike.com^
 ||adyun.com^
 ||adz2you.net^
 ||adz.wattpad.com^
-! dead 2026-11-15 ||adzcore.com^
+||adzcore.com^
 ||adzerk.com^
 ||adzerk.net^
 ||adzerk.s3.amazonaws.com^
@@ -3088,7 +3088,7 @@ http://twitcount.com$3p
 ||africawin.com^
 ||afsanalytics.com^
 ||afternoon.world^
-! dead 2026-11-15 ||agacelebir.com^
+||agacelebir.com^
 ||agcdn.com^
 ||agent.tamedia.com.tw^
 ||agentanalytics.com^
@@ -3149,12 +3149,12 @@ http://twitcount.com$3p
 ||alliance4creativity.com^
 ||alliancegravity.com^
 ||allinoneprofits.com^
-! dead 2026-11-22 ||allmobilize.com^
+||allmobilize.com^
 ||ally.cc^
 ||allyes.com^
 ||alog.umengcloud.com^
 ||aloofvest.com^
-! dead 2026-11-15 ||alooma.com^
+||alooma.com^
 ||alphonso.tv^
 ||altbeacon.org^
 ||altmetric.com^
@@ -3165,7 +3165,7 @@ http://twitcount.com$3p
 ||amavalet.com^
 ||amavirgin.pro^
 ||amazingcounters.com^
-! dead 2026-11-15 ||amazing-dating.com^
+||amazing-dating.com^
 ||amazon-adsystem.com^
 ||amazonappservices.com^
 ||ambassador-api.s3.amazonaws.com^
@@ -3284,7 +3284,7 @@ http://twitcount.com$3p
 ||anapixel.elmundo.es^
 ||anapixel.marca.com^
 ||and.co.uk^
-! dead 2026-11-15 ||andomedia.com^
+||andomedia.com^
 ||androidapi.mxplay.com^
 ||androidc.mxplay.com^
 ||androidcrosspromoapi.herokuapp.com^
@@ -3373,7 +3373,7 @@ http://twitcount.com$3p
 ||applied-statistics.at^
 ||applifier.com^
 ||applift.com^
-! dead 2026-11-15 ||applinzi.com^
+||applinzi.com^
 ||applovin.com^
 ||applvn.com^
 ||applytics.nordvpn.com^
@@ -3391,10 +3391,10 @@ http://twitcount.com$3p
 ||apppcdownload.com^
 ||apppromotionsummit.com^
 ||appround.biz^
-! dead 2026-11-15 ||appsee.com^
+||appsee.com^
 ||app-service3.com^
 ||appsflyer.com^
-! dead 2026-10-18 ||apps-mobile.xyz^
+||apps-mobile.xyz^
 ||app-staging.vidyard.com^
 ||appsworld.online^
 ||apptentive.com^
@@ -3402,7 +3402,7 @@ http://twitcount.com$3p
 ||apptivo.com^
 ||apptocash.com^
 ||apptornado.com^
-! dead 2026-11-22 ||apptrackco.com^
+||apptrackco.com^
 ||app-us1.com^
 ||app_usa_prod_eqffnyamdzrb.s3.amazonaws.com^
 ||apsalar.com^
@@ -3423,7 +3423,7 @@ http://twitcount.com$3p
 ||archswimming.com^
 ||arcspire.io^
 ||ard.yahoo.co.jp^
-! dead 2026-11-15 ||areametrics.com^
+||areametrics.com^
 ||areyouabot.net^
 ||areyouontraq.com^
 ||arsdev.net^
@@ -3451,7 +3451,7 @@ http://twitcount.com$3p
 ||atdmt.com^
 ||atech.ne.jp^
 ||atedra.com^
-! dead 2026-11-15 ||atemda.com^
+||atemda.com^
 ||ati-host.net^
 ||atinternet.com^
 ! dead 2026-11-15 ||atjigglypuffor.com^
@@ -3465,10 +3465,10 @@ http://twitcount.com$3p
 ||atomx.com^
 ||atozmanuals.com^
 ||atp.fox^
-! dead 2026-11-08 ||atp.io^
+||atp.io^
 ||atpclick.com^
 ||atrack.avplayer.com^
-! dead 2026-08-30 ||atrafficreseller.co^
+||atrafficreseller.co^
 ||attentivemobile.com^
 ||attn.tv^
 ||attributiontrackingga.googlecode.com^
@@ -3532,10 +3532,10 @@ http://twitcount.com$3p
 ||ayc0zsm69431gfebd.xyz^
 ||ayi.ma^
 ||ayima.com^
-! dead 2026-11-15 ||azalead.com^
+||azalead.com^
 ||azerion.com^
 ||azetklik.sk^
-! dead 2026-11-15 ||azoaltou.com^
+||azoaltou.com^
 ||b0e8.com^
 ||b1.nel.goog^
 ||b1img.com^
@@ -3617,7 +3617,7 @@ http://twitcount.com$3p
 ||beacon.sina.com.cn^
 ||beacon.walmart.com^
 ||beaconpush.com^
-! dead 2026-11-15 ||beaconsinspace.com^
+||beaconsinspace.com^
 ! dead 2026-07-26 ||beamincrease.com^
 ||beanstock.com^
 ||beanstockmedia.com^
@@ -3680,7 +3680,7 @@ http://twitcount.com$3p
 ||beverlyhillsmd.com^
 ||bewarespray.com^
 ||bewilderedblade.com^
-! dead 2026-11-15 ||beyanmaan.com^
+||beyanmaan.com^
 ||beyourownaffiliate.com^
 ||beyourxfriend.com^
 ||bfmio.com^
@@ -3720,7 +3720,7 @@ http://twitcount.com$3p
 ||bigo-sext.com^
 ||bildwl.mobile.de^
 ||billboard.cz^
-! dead 2026-11-15 ||bill-info.com^
+||bill-info.com^
 ||billmscurlrev.com^
 ||billowybead.com^
 ||bilsyndication.com^
@@ -3737,7 +3737,7 @@ http://twitcount.com$3p
 ||binstats.com^
 ||birdseed.io^
 ||bisiraczyxbu.com^
-! dead 2026-11-15 ||bisonads.com^
+||bisonads.com^
 ||bisrv.com^
 ||bitable.com^
 ||bit-ad.com^
@@ -3747,10 +3747,10 @@ http://twitcount.com$3p
 ||bitcoinadvertisers.com^
 ! dead 2026-11-22 ||bitdefendercentral.support^
 ||bitdefenderlogin.org^
-! dead 2026-11-15 ||bitdefenderlogins.com^
+||bitdefenderlogins.com^
 ||bitdefendermyanmar.com^
 ||bitdefenderonline.com^
-||bitlytics.id^
+! dead 2026-12-06 ||bitlytics.id^
 ||bitrix24.com^
 ||bitrix24.ru^
 ||bitrix.info^
@@ -3811,7 +3811,7 @@ http://twitcount.com$3p
 ||blueserving.com^
 ||blueshiftmail.com^
 ||bluesq.com^
-! dead 2026-11-15 ||bluestreak.com^
+||bluestreak.com^
 ||bluetrackmedia.com^
 ||blushingbeast.com^
 ||blutrumpet.com^
@@ -3839,7 +3839,7 @@ http://twitcount.com$3p
 ||boffoadsfeeds.com^
 ||boilingbeetle.com^
 ||boingdragon.com^
-! dead 2026-11-15 ||boldcenter.com^
+||boldcenter.com^
 ||bombora.com^
 ||bomek.com^
 ||bongacash.com^
@@ -3847,7 +3847,7 @@ http://twitcount.com$3p
 ||bookcorps.com^
 ||book-mark.net^
 ||booknower.com^
-||boom.ro^
+! dead 2026-12-06 ||boom.ro^
 ||boomads.com^
 ||boomerang.com.au^
 ||boomeranggmail.com^
@@ -3878,7 +3878,7 @@ http://twitcount.com$3p
 ||bradul.creatory.org^
 ||braincash.com^
 ||brainient.com^
-! dead 2026-09-27 ||brandads.net^
+||brandads.net^
 ||brandaffinity.net^
 ||brandcrumb.com^
 ||brand-display.com^
@@ -3947,7 +3947,7 @@ http://twitcount.com$3p
 ||bucketsofbanners.com^
 ||buckridge.link^
 ||bucksense.com^
-! dead 2026-11-15 ||budsinc.com^
+||budsinc.com^
 ||budvawshes.ru^
 ||bugfender.com^
 ||bugherd.com^
@@ -3956,7 +3956,7 @@ http://twitcount.com$3p
 ||bugly.qq.com^
 ||bugs.dojotoolkit.org^
 ||bugsense.appspot.com^
-! dead 2026-11-15 ||bugsense.com^
+||bugsense.com^
 ||bugsnag.8x8.com^
 ||bugsnag.com^
 ||builder.com^
@@ -4075,7 +4075,7 @@ http://twitcount.com$3p
 ||cdin.me^
 ||cdn2.ghostery.com^
 ||cdn4ads.com^
-! dead 2026-11-15 ||cdn15.com^
+||cdn15.com^
 ! dead 2026-11-15 ||cdn-103.animevibe.wtf^
 ||cdn.comedia.coccoc.com^
 ||cdn.moba.mobials.com^
@@ -4144,7 +4144,7 @@ http://twitcount.com$3p
 ||chocolateplatform.com^
 ||choconart.com^
 ||choozle.com^
-! dead 2026-11-15 ||choupsee.com^
+||choupsee.com^
 ||chrantary-vocking.com^
 ||chrome.it^
 ||chromeapps.site^
@@ -4181,7 +4181,7 @@ http://twitcount.com$3p
 ||cleverppc.com^
 ||cleverreach.com^
 ||click2go.me^
-! dead 2026-11-15 ||click10.com^
+||click10.com^
 ||click.aliexpress.com^
 ||click.aliyun.com^
 ||click.e.ea.com^
@@ -4223,7 +4223,7 @@ http://twitcount.com$3p
 ||clicksco.com^
 ||clicksegypt.net^
 ! dead 2026-11-22 ||clickshield.net^
-! dead 2026-11-15 ||clicksocean.com^
+||clicksocean.com^
 ||clicksor.com^
 ||clicksor.net^
 ||clickstoclaim.com^
@@ -4468,7 +4468,7 @@ http://twitcount.com$3p
 ||cpy-crack.com^
 ||cqcounter.com^
 ||cquotient.com^
-! dead 2026-11-22 ||crabbychin.com^
+||crabbychin.com^
 ||crakmedia.com^
 ||crakrevenue.com^
 ||crash.steampowered.com^
@@ -4512,7 +4512,7 @@ http://twitcount.com$3p
 ||crtx.info^
 ||crwdcntrl.net^
 ||cryprox.yandex.net^
-! dead 2026-11-22 ||cryptobara.com^
+||cryptobara.com^
 ||cryptobrowser.site^
 ||cryptobrowser.space^
 ||cryptocoinsad.com^
@@ -4545,7 +4545,7 @@ http://twitcount.com$3p
 ||cybermedia.co.in^
 ||cybermediaservices.net^
 ||cybermeetfun.com^
-! dead 2026-11-15 ||cyveillance.com^
+||cyveillance.com^
 ||czx5eyk0exbhwp43ya.biz^
 ||d1f4dp0syfp2oq.cloudfront.net^
 ||d2focgxak1cn74.cloudfront.net^
@@ -4581,7 +4581,7 @@ http://twitcount.com$3p
 ||datafastguru.info^
 ||datafest.com^
 ||datafront.co^
-! dead 2026-11-15 ||datalicious.com^
+||datalicious.com^
 ||datamind.ru^
 ||datanyze.com^
 ||data-optout-service.uca.cloud.unity3d.com^
@@ -4620,7 +4620,7 @@ http://twitcount.com$3p
 ||defaultsearch.co^
 ||definemedia.de^
 ||definitimedia.com^
-! dead 2026-11-15 ||defpush.com^
+||defpush.com^
 ||deletealltweets.com^
 ||delightdriving.com^
 ||delitraff.com^
@@ -4634,7 +4634,7 @@ http://twitcount.com$3p
 ||demorgen.be^
 ||densou.dk^
 ||departapp.com^
-! dead 2026-11-15 ||deployads.com^
+||deployads.com^
 ||dep-x.com^
 ||deqwas.net^
 ||deseretdigital.com^
@@ -4688,14 +4688,14 @@ http://twitcount.com$3p
 ||directaffiliate.com^
 ||directdexchange.com^
 ||direct-events-collector.spot.im^
-! dead 2026-11-15 ||direct-stats.com^
+||direct-stats.com^
 ||directus.libertycdn.com^
 ||discord.co^
 ||discord.gift^
 ||discord.gifts^
 ||discordresolver.c99.nl^
 ||discreetfield.com^
-! dead 2026-11-22 ||discreetfinding.com^
+||discreetfinding.com^
 ! dead 2026-11-15 ||discuz.gtimg.cn^
 ||display.io^
 ||displaycontentprofit.com^
@@ -4766,10 +4766,10 @@ http://twitcount.com$3p
 ||downloadmyinboxhelper.com^
 ||downloadpartytab.com^
 ||downloadplayer.xyz^
-! dead 2026-11-15 ||downloadrecipesearch.com^
+||downloadrecipesearch.com^
 ||downloads2020.com^
 ||downloads.info^
-! dead 2026-11-15 ||dozubatan.com^
+||dozubatan.com^
 ||dpbolvw.net^
 ||dpmsrv.com^
 ||dprtb.com^
@@ -4809,7 +4809,7 @@ http://twitcount.com$3p
 ||du1k.com^
 ||duapps.com^
 ||duba.net^
-! dead 2026-11-15 ||duckbase.com^
+||duckbase.com^
 ||duckduckgoo.com^
 ||dup.baidustatic.com^
 ||durationmedia.net^
@@ -4835,14 +4835,14 @@ http://twitcount.com$3p
 ||earnco.in^
 ||earnify.com^
 ||easycounter.com^
-! dead 2026-11-15 ||easydirectionsfinder.com^
+||easydirectionsfinder.com^
 ||easydmp.net^
 ||easyfun.biz^
 ||easygamepromo.com^
 ||easyhitcounters.com^
 ||easypcoptimizer.com^
 ||easysexnearyou.com.s3-website-us-west-1.amazonaws.com^
-! dead 2026-08-02 ||easy-sexxx.com^
+||easy-sexxx.com^
 ||easyspeedtest.co^
 ||easytomessage.com^
 ! dead 2026-07-26 ||eatsidebicep.com^
@@ -4913,7 +4913,7 @@ http://twitcount.com$3p
 ||eneverals.biz^
 ||engage.vzw.com^
 ||engagebay.com^
-||engagement.feedly.com^
+! dead 2026-12-06 ||engagement.feedly.com^
 ||engagetosell.com^
 ||engageya.com^
 ||engagio.com^
@@ -4951,7 +4951,7 @@ http://twitcount.com$3p
 ||esomniture.com^
 ||esputnik.com^
 ||essayprofit.com^
-! dead 2026-11-15 ||estat.com^
+||estat.com^
 ||et.nytimes.com^
 ||etahub.com^
 ||etarget.eu^
@@ -5018,7 +5018,7 @@ http://twitcount.com$3p
 ! dead 2026-11-15 ||expertnifg.com^
 ||expertsecrets.com^
 ||expertspost.com^
-! dead 2026-11-15 ||explainedpurposes.com^
+||explainedpurposes.com^
 ||explorads.com^
 ||exponential.com^
 ||exposebox.com^
@@ -5098,7 +5098,7 @@ http://twitcount.com$3p
 ||ferianc.com^
 ||fessoovy.com^
 ||fibonad.com^
-! dead 2026-11-15 ||fidelity-media.com^
+||fidelity-media.com^
 ||fidzup.com^
 ||fiksu.com^
 ||filebulldog.com^
@@ -5163,7 +5163,7 @@ http://twitcount.com$3p
 ||fortnitechat.site^
 ||fortvision.com^
 ||forwrdnow.com^
-! dead 2026-11-15 ||forzubatr.com^
+||forzubatr.com^
 ! dead 2026-11-15 ||fouoh.com^
 ||fourchan.com^
 ||fourier.alibaba.com^
@@ -5175,7 +5175,7 @@ http://twitcount.com$3p
 ||fp-afd-ccc.com^
 ||fp-cdn.azureedge.net^
 ||fpcpopunder.com^
-! dead 2026-11-15 ||fpctraffic3.com^
+||fpctraffic3.com^
 ||fpjs.io^
 ||fpop.net^
 ||fqtag.com^
@@ -5195,24 +5195,24 @@ http://twitcount.com$3p
 ||freegeoip.app^
 ||freegeoip.net^
 ||freegeoip-rm.herokuapp.com^
-! dead 2026-08-30 ||freegiftcards.co^
+||freegiftcards.co^
 ||freeindoapp.com^
 ||free-kassa.ru^
 ! dead 2026-10-25 ||freenudist.eu^
 ||freeresultsguide.com^
 ||freesexlinks4you.org^
 ||freesexlist.org^
-! dead 2026-11-15 ||freeskreen.com^
+||freeskreen.com^
 ||freestat.hu^
 ||freestats.com^
-! dead 2026-11-15 ||freetemplatefinder.com^
+||freetemplatefinder.com^
 ||freetestnow.app^
 ||free-track.net^
 ||freeusersonline.com^
 ||freeweb.siol.net^
 ||free-website-hit-counters.com^
 ||freewebsites.com^
-! dead 2026-11-15 ||free-website-statistics.com^
+||free-website-statistics.com^
 ||freewheel.tv^
 ||freexmedia.de^
 ||freexxxapp.com^
@@ -5377,7 +5377,7 @@ http://twitcount.com$3p
 ||getintent.com^
 ||getjaco.com^
 ||getmyads.com^
-! dead 2026-11-15 ||getnotify.com^
+||getnotify.com^
 ||getpushmonkey.com^
 ||getresponse.com^
 ||getrockerbox.com^
@@ -5407,7 +5407,7 @@ http://twitcount.com$3p
 ||givemeofferlnk.com^
 ||glassmilheart.com^
 ||gleam.io^
-! dead 2026-08-02 ||glersakr.com^
+||glersakr.com^
 ||glia.com^
 ||glispa.com^
 ||glitter.services.disqus.com^
@@ -5417,7 +5417,7 @@ http://twitcount.com$3p
 ||globalchat1.com^
 ||globalmediagroup.pt^
 ||globalnoticias.pt^
-! dead 2026-11-15 ||globaloffersnow.com^
+||globaloffersnow.com^
 ||globalwidemedia.com^
 ||globaxy.com^
 ||globetoday.com^
@@ -5470,7 +5470,7 @@ http://twitcount.com$3p
 ||googlee.com^
 ||googleoptimize.com^
 ||googlesyndication.com^
-||googlesyndication.com.proxy.c9w.net^
+! dead 2026-12-06 ||googlesyndication.com.proxy.c9w.net^
 ||googletagmanager.com^
 ||googletagservices.com^
 ||googletraveladservices.com^
@@ -5502,7 +5502,7 @@ http://twitcount.com$3p
 ||grahamdigital.com^
 ||graizoah.com^
 ||gramombird.com^
-! dead 2026-11-15 ||granitemedia.com^
+||granitemedia.com^
 ! dead 2026-09-27 ||grantgame.com^
 ||grapeshot.co.uk^
 ! dead 2026-07-26 ||graphigostream.prd.dlive.tv^
@@ -5514,14 +5514,14 @@ http://twitcount.com$3p
 ||gr-cdn.com^
 ||greedseed.world^
 ||greengrowth.space^
-! dead 2026-11-22 ||greenjade88.com^
+||greenjade88.com^
 ||greenrecru.biz^
 ||green-red.com^
 ! dead 2026-08-02 ||greetzebra.com^
 ||greystripe.com^
 ||grgs.ro^
 ! dead 2026-08-23 ||gridcash.net^
-! dead 2026-11-15 ||gridserver.com^
+||gridserver.com^
 ||grmtech.net^
 ||groovehq.com^
 ||groovinads.com^
@@ -5542,7 +5542,7 @@ http://twitcount.com$3p
 ||gsacollections-pa.googleapis.com^
 ||gscontxt.net^
 ||gse.io^
-! dead 2026-11-15 ||gsecurecontent.com^
+||gsecurecontent.com^
 ||gssp.asia^
 ||gsspat.jp^
 ||gstsvc.webcamwiz.com^
@@ -5606,7 +5606,7 @@ http://twitcount.com$3p
 ||hentaifap.land^
 ||hexcan.com^
 ||hey.lt^
-! dead 2026-11-15 ||heyzap.com^
+||heyzap.com^
 ||hfc195b.com^
 ||hhpreview.com^
 ||hiboox.com^
@@ -5654,7 +5654,7 @@ http://twitcount.com$3p
 ||horny-honey.online^
 ||hornythieftales.com^
 ||hostcontrol.com^
-! dead 2026-11-15 ||hostedprebid.com^
+||hostedprebid.com^
 ||hostingprod.com^
 ||hotelchamp.com^
 ||hotjar.com^
@@ -5696,9 +5696,9 @@ http://twitcount.com$3p
 ||hubs.vidyard.com^
 ||hubspotemail.net^
 ||hubspotfeedback.com^
-! dead 2026-11-15 ||hubtraffic.com^
+||hubtraffic.com^
 ||hubvisor.io^
-! dead 2026-11-15 ||hubxt.com^
+||hubxt.com^
 ||huffson-delivery.com^
 ||hullapp.io^
 ||huluim.com^
@@ -5831,7 +5831,7 @@ http://twitcount.com$3p
 ||indexww.com^
 ||indiaantivirus.com^
 ||indieclick.com^
-! dead 2026-11-22 ||indieclicktv.com^
+||indieclicktv.com^
 ||industrybrains.com^
 ||infectiousmedia.com^
 ||infinityads.com^
@@ -5922,7 +5922,7 @@ http://twitcount.com$3p
 ||intellitxt.com^
 ||intent.com^
 ||intentiq.com^
-! dead 2026-11-15 ||inter1ads.com^
+||inter1ads.com^
 ||inter.net.il^
 ||interactiveone.com^
 ||intergi.com^
@@ -5993,7 +5993,7 @@ http://twitcount.com$3p
 ||ipromote.com^
 ||ipstack.com^
 ||ipstack.net^
-! dead 2026-11-15 ||ipstat.com^
+||ipstat.com^
 ||ipstatp.com^
 ||iqzone.com^
 ||iredirect.net^
@@ -6007,7 +6007,7 @@ http://twitcount.com$3p
 ||is-a-dead.link^
 ||isboost.co.jp^
 ||isearch-net.com^
-! dead 2026-10-04 ||isitelab.io^
+||isitelab.io^
 ||islay.tech^
 ||ismatlab.com^
 ||isnssdk.com^
@@ -6107,7 +6107,7 @@ http://twitcount.com$3p
 ||kadem.com.tr^
 ||kade-project.de^
 ||kadikoyden.com^
-||kadman.net^
+! dead 2026-12-06 ||kadman.net^
 ||kads.k-network.com^
 ||kaelfleming.com^
 ||kafe-kapitol.ru^
@@ -6152,7 +6152,7 @@ http://twitcount.com$3p
 ||kaltechmanufacturing.com^
 ||kalyanglobal.com^
 ||kamabokoworks.jp^
-! dead 2026-08-16 ||kamagra-nederland.nl^
+||kamagra-nederland.nl^
 ||kamalsinha.com^
 ||kambasoft.com^
 ||kamden.com^
@@ -6209,18 +6209,18 @@ http://twitcount.com$3p
 ||karasuma-cn.ws^
 ||karasxxx.com^
 ||karawin.fr^
-! dead 2026-11-15 ||kardjali-redcross.com^
+||kardjali-redcross.com^
 ||kardun.com^
 ||karenrowe.com^
 ||karespade.com^
 ||kargo.com^
-! dead 2026-11-15 ||karinacurriexxx.com^
+||karinacurriexxx.com^
 ||karinarohde.com.br^
 ||karinedamphousse.com^
 ||karizmatski1.tajmayah.com^
 ! dead 2026-10-04 ||karlast.com^
 ||karleyt.narod.ru^
-! dead 2026-11-15 ||karlshouse.com^
+||karlshouse.com^
 ||karmaconceptz.com^
 ||karmajunction.com^
 ||karmaskids.com^
@@ -6233,7 +6233,7 @@ http://twitcount.com$3p
 ||kartin.co.in^
 ||kartiniresto.com^
 ||kartteam.pl^
-! dead 2026-11-15 ||kartupintar.com^
+||kartupintar.com^
 ||karupspc.com^
 ||kar-yapi.com^
 ! dead 2026-08-02 ||kaseykox.com^
@@ -6241,8 +6241,8 @@ http://twitcount.com$3p
 ||kashishgroup.com^
 ||kashubadesign.ru^
 ||kasihfoundation.org^
-! dead 2026-11-15 ||kasinolasvegas.com^
-! dead 2026-11-15 ||kasino-suomi.com^
+||kasinolasvegas.com^
+||kasino-suomi.com^
 ||kasioraprzezneciora.za.pl^
 ||kaspar.free.fr^
 ||kasparpr.cz^
@@ -6267,7 +6267,7 @@ http://twitcount.com$3p
 ||katize.com^
 ||katsindia.com^
 ||katushka.net^
-! dead 2026-11-22 ||katzdev.com^
+||katzdev.com^
 ||katzr.net^
 ||kaumudi.in^
 ||kaunieciams.lt^
@@ -6284,17 +6284,17 @@ http://twitcount.com$3p
 ||kaytri.com^
 ||kayvit.com^
 ||kaz.kz^
-! dead 2026-11-15 ||kazaa.com^
+||kazaa.com^
 ||kazaalite.pl^
 ||kazaa-lite.ws^
 ||kazachij-kordon.ru^
 ||kazak.vot.pl^
 ||kazan.xrus.org^
 ||kazannakliyat.com^
-! dead 2026-11-15 ||kazhin.com^
+||kazhin.com^
 ||kazinogames.lv^
 ||kazka.ru^
-! dead 2026-11-15 ||kazulah.com^
+||kazulah.com^
 ||kazutrade.info^
 ||kba.ch^
 ||kbcleaning.ca^
@@ -6340,12 +6340,12 @@ http://twitcount.com$3p
 ||keepass.fr^
 ! dead 2026-08-30 ||keepmydevicesafe.com^
 ||keepout.net^
-! dead 2026-11-15 ||keeppcsafe.com^
+||keeppcsafe.com^
 ||keepvids.com^
 ||keets.com^
 ||keeva.com.ph^
 ||keginverness.com^
-! dead 2026-11-15 ||kehojaterveys.com^
+||kehojaterveys.com^
 ||kehovaszer.hu^
 ||keimolankaiku.fi^
 ||kejet.com^
@@ -6387,10 +6387,10 @@ http://twitcount.com$3p
 ||klangoo.com^
 ||klaviyo.com^
 ||klickly.com^
-! dead 2026-11-15 ||klickthru.com^
+||klickthru.com^
 ||kline.rizon.net^
 ||klivetv.co^
-! dead 2026-11-15 ||klsdee.com^
+||klsdee.com^
 ||kma.biz^
 ||kn3.net^
 ||knl.mntzrlt.net^
@@ -6499,7 +6499,7 @@ http://twitcount.com$3p
 ||librato.com^
 ||librato-collector.genius.com^
 ||libs.baidu.com^
-! dead 2026-11-15 ||lifehealthpro.com^
+||lifehealthpro.com^
 ||liftoff.io^
 ||ligatus.com^
 ||lightboxcdn.com^
@@ -6526,7 +6526,7 @@ http://twitcount.com$3p
 ||lionmobi.com^
 ||liqwid.net^
 ||lisnr.com^
-! dead 2026-11-15 ||listbonus.com^
+||listbonus.com^
 ||listenloop.com^
 ||listjoe.com^
 ||listrak.com^
@@ -6656,7 +6656,7 @@ http://twitcount.com$3p
 ||luckyorange.com^
 ||luckyorange.net^
 ||luckypatcher.co^
-! dead 2026-11-15 ||luckypushh.com^
+||luckypushh.com^
 ||ludashi.com^
 ||lumberamount.com^
 ||luminati.io^
@@ -6700,7 +6700,7 @@ http://twitcount.com$3p
 ||majus.xyz^
 ||makedreamprofits.ru^
 ||makemyvids.com^
-! dead 2026-11-15 ||makerads.xyz^
+||makerads.xyz^
 ||maldini.xyz^
 ||malware-error.mozilla.com^
 ||malwarefinder.net^
@@ -6761,15 +6761,15 @@ http://twitcount.com$3p
 ||mbjrkm.link^
 ||mbsug.ssl.so.com^
 ||mbtrx.com^
-! dead 2026-11-15 ||mbzl-pro.xyz^
+||mbzl-pro.xyz^
 ||mc.yandex.ru^
 ||mcc.godaddy.com^
 ||mdn.neowin.net^
 ||mdpcdn.com^
 ||mdrtrck.com^
 ||mdyjmp.com^
-! dead 2026-11-15 ||meapk.com^
-! dead 2026-11-15 ||measuread.com^
+||meapk.com^
+||measuread.com^
 ||meatydime.com^
 ||media6degrees.com^
 ||media.net^
@@ -6806,7 +6806,7 @@ http://twitcount.com$3p
 ||meetrics.net^
 ||megadeals.com^
 ||megadeals.ltd^
-! dead 2026-11-22 ||megadeals.net^
+||megadeals.net^
 ||megadeals.org^
 ||megalibido.com^
 ||megapopads.com^
@@ -6840,7 +6840,7 @@ http://twitcount.com$3p
 ||meter-svc.nytimes.com^
 ||metok.sys.miui.com^
 ||metric.kleientertainment.com^
-! dead 2026-11-15 ||metrica-yandex.com^
+||metrica-yandex.com^
 ||metricbuzz.com^
 ||metricode.com^
 ||metrics0.com^
@@ -6860,7 +6860,7 @@ http://twitcount.com$3p
 ||metrics-logger.spot.im^
 ||metricswpsh.com^
 ||metrix.ir^
-! dead 2026-11-15 ||mezimedia.com^
+||mezimedia.com^
 ||mfadsrvr.com^
 ||mftracking.imfast.io^
 ||mfzjdq.com^
@@ -6869,7 +6869,7 @@ http://twitcount.com$3p
 ||mgid.com^
 ||mgmt.consumer.amp.cisco.com^
 ||mi82ltk3veb7.com^
-! dead 2026-11-15 ||mia-chat.com^
+||mia-chat.com^
 ||miaozhen.com^
 ||miarroba.com^
 ||miarroba.es^
@@ -6968,7 +6968,7 @@ http://twitcount.com$3p
 ||mobvista.com^
 ||mocean.mobi^
 ||mochiads.com^
-! dead 2026-11-15 ||mockingfish.com^
+||mockingfish.com^
 ||modernizr.com^
 ||modulepush.com^
 ||moevideo.biz^
@@ -6977,7 +6977,7 @@ http://twitcount.com$3p
 ||mondoads.s3.amazonaws.com^
 ||monerominer.rocks^
 ||monetate.net^
-! dead 2026-08-30 ||monetiza.co^
+||monetiza.co^
 ||monetize-api.coronalabs.com^
 ||monetize-me.com^
 ||monetizemore.com^
@@ -6999,7 +6999,7 @@ http://twitcount.com$3p
 ||morehitserver.com^
 ||mostbet.partners^
 ||mostwantedhf.info^
-! dead 2026-11-15 ||motdgd.com^
+||motdgd.com^
 ||motigo.com^
 ||motormobile.com^
 ||mouseflow.com^
@@ -7072,7 +7072,7 @@ http://twitcount.com$3p
 ||mymediarecommendations.com^
 ||mynsystems.com^
 ||myntelligence.com^
-! dead 2026-11-15 ||myorgasmporn.com^
+||myorgasmporn.com^
 ||myownemail.com^
 ||myphonesupport.com^
 ||mypurecloud.com^
@@ -7087,7 +7087,7 @@ http://twitcount.com$3p
 ||my-trafficempire.com^
 ||myvipcontacts.com^
 ||myvisualiq.net^
-! dead 2026-11-15 ||myway.com^
+||myway.com^
 ||mywebclick.net^
 ||mywebresult.com^
 ||mywebstats.com.au^
@@ -7103,10 +7103,10 @@ http://twitcount.com$3p
 ||nakedreel.com^
 ||nan46ysangt28eec.com^
 ||nanabook.com^
-! dead 2026-11-15 ||nandomedia.com^
+||nandomedia.com^
 ||nanigans.com^
 ||nanointeractive.com^
-! dead 2026-08-30 ||nanorep.co^
+||nanorep.co^
 ||narrativ.com^
 ||narrative.io^
 ||nathandale.com^
@@ -7117,7 +7117,7 @@ http://twitcount.com$3p
 ||nativeroll.tv^
 ||nativesubscribe.pro^
 ||nativex.com^
-! dead 2026-10-04 ||native-x.io^
+||native-x.io^
 ||nativo.com^
 ! dead 2026-11-15 ||naughtysearch.xyz^
 ||navdmp.com^
@@ -7131,9 +7131,9 @@ http://twitcount.com$3p
 ||ncads.s3.amazonaws.com^
 ||ncaudienceexchange.com^
 ||nds-network-nav.ea.com^
-! dead 2026-11-15 ||neatab.com^
+||neatab.com^
 ! dead 2026-11-22 ||nedstat.net^
-! dead 2026-11-15 ||need2find.com^
+||need2find.com^
 ||neg.bg^
 ||negishim.com^
 ||negyuk.com^
@@ -7147,7 +7147,7 @@ http://twitcount.com$3p
 ||nerohut.com^
 ||nervoussummer.com^
 ||neskaties.lv^
-! dead 2026-09-27 ||nessainy.net^
+||nessainy.net^
 ||netcpms.com^
 ||netinfo.bg^
 ||netinfocompany.bg^
@@ -7174,7 +7174,7 @@ http://twitcount.com$3p
 ||newoctads.com^
 ! dead 2026-11-22 ||newpush.support^
 ||newrelic.com^
-||newrrb.bid^
+! dead 2026-12-06 ||newrrb.bid^
 ||newscgp.com^
 ||newscred.com^
 ||newsharecounts.com^
@@ -7190,7 +7190,7 @@ http://twitcount.com$3p
 ||newthuads.com^
 ||newyay.com^
 ||nexac.com^
-! dead 2026-11-15 ||nexage.com^
+||nexage.com^
 ||nexstardigital.com^
 ||next14.com^
 ||nextag.com^
@@ -7237,7 +7237,7 @@ http://twitcount.com$3p
 ||notify6.com^
 ||notify.solutions^
 ||notifybrowser.com^
-! dead 2026-11-22 ||notifychheck.com^
+||notifychheck.com^
 ||notifydomain.com^
 ||notify-service.com^
 ||notifyvisitors.com^
@@ -7274,7 +7274,7 @@ http://twitcount.com$3p
 ||nuggad.net^
 ||nui.media^
 ||numberly.com^
-! dead 2026-11-15 ||nuvidp.com^
+||nuvidp.com^
 ||nvidiacenter.com^
 ||nvrblk.xyz^
 ||nxakpj4ac8gkd53.info^
@@ -7297,7 +7297,7 @@ http://twitcount.com$3p
 ||oceantogames.com^
 ||ocelot.pushbullet.com^
 ||ocelotbot.com^
-! dead 2026-11-15 ||oclasrv.com^
+||oclasrv.com^
 ||ocry.net^
 ||oct8ne.com^
 ||octaneai.com^
@@ -7313,14 +7313,14 @@ http://twitcount.com$3p
 ||offers.hooligapps.com^
 ||offers.t-mobile.com^
 ||offers-api.ghostery.net^
-! dead 2026-11-15 ||offerseven.com^
+||offerseven.com^
 ||offerslook.com^
 ||offersuperhub.com^
 ||offervault.com^
 ||officedepot.com^
 ||offmedia.bg^
-! dead 2026-11-15 ||offoonguser.com^
-! dead 2026-11-15 ||ofgogoatan.com^
+||offoonguser.com^
+||ofgogoatan.com^
 ||ofpoison.com^
 ||ogeri.ru^
 ||oghub.io^
@@ -7370,7 +7370,7 @@ http://twitcount.com$3p
 ! dead 2026-11-01 ||onecollector.cloudapp.aria.akadns.net^
 ||one-count.com^
 ||onecount.net^
-! dead 2026-11-15 ||onemboaran.com^
+||onemboaran.com^
 ||onesearch.org^
 ||onesettings-windowsservices-tas.msedge.net^
 ||onesignal.com^
@@ -7386,10 +7386,10 @@ http://twitcount.com$3p
 ||onlinemapfinder.com^
 ||onlinemediahits.com^
 ||online-metrix.net^
-! dead 2026-11-15 ||onlineuserscounter.com^
+||onlineuserscounter.com^
 ||on-nets.com^
 ||onscroll.com^
-! dead 2026-11-15 ||onstunkyr.com^
+||onstunkyr.com^
 ||onthe.io^
 ||onwardclick.co.com^
 ||onwardclick.com^
@@ -7416,7 +7416,7 @@ http://twitcount.com$3p
 ||openxxxporn.com^
 ||operachina.com^
 ||operamini-sub.osp.opera.software^
-! dead 2026-11-15 ||opexanalytics.com^
+||opexanalytics.com^
 ||opforpro.com^
 ||ophan.theguardian.com^
 ||opicle.com^
@@ -7426,7 +7426,7 @@ http://twitcount.com$3p
 ! dead 2026-10-04 ||opolen.com.br^
 ||opoxv.com^
 ||opsen.dolphin-browser.com^
-! dead 2026-11-15 ||opstag.com^
+||opstag.com^
 ||opt8.co^
 ||optad360.io^
 ||optanon.blob.core.windows.net^
@@ -7443,7 +7443,7 @@ http://twitcount.com$3p
 ||optnmstr.com^
 ||optnx.com^
 ||optomaton.com^
-! dead 2026-11-15 ||optyruntchan.com^
+||optyruntchan.com^
 ||orangeads.fr^
 ||orangeadvertising.fr^
 ||oriel.io^
@@ -7524,9 +7524,9 @@ http://twitcount.com$3p
 ||pathful.com^
 ||pathlime.com^
 ||patithatspartal.pro^
-! dead 2026-11-15 ||payclick.com^
+||payclick.com^
 ||payclick.it^
-! dead 2026-11-15 ||payeer.com^
+||payeer.com^
 ||paypop.org^
 ||paywall-ad-bucket.s3.amazonaws.com^
 ||pb.sogou.com^
@@ -7534,7 +7534,7 @@ http://twitcount.com$3p
 ||pbprof.com^
 ||pc3ads.com^
 ||pc-gizmos.com^
-! dead 2026-11-15 ||pcgmer.com^
+||pcgmer.com^
 ||pclick.europe.yahoo.com^
 ||pclick.internal.yahoo.com^
 ||pclick.yahoo.com^
@@ -7583,7 +7583,7 @@ http://twitcount.com$3p
 ||phluant.com^
 ||phnx.click^
 ||phoenix-widget.com^
-! dead 2026-11-15 ||phortaub.com^
+||phortaub.com^
 ||phunware.com^
 ||piano.io^
 ||picanalysis.vivo.com.cn^
@@ -7670,7 +7670,7 @@ http://twitcount.com$3p
 ||podium.com^
 ||podsolnu9hi10.com^
 ||pointmediatracker.com^
-! dead 2026-11-22 ||pointwise.co^
+||pointwise.co^
 ||poisism.com^
 ||pokalbis.narod.ru^
 ||pokazuwka.com^
@@ -7704,16 +7704,16 @@ http://twitcount.com$3p
 ||popupmaker.com^
 ||porn4real.com^
 ||porn2012.com^
-! dead 2026-11-15 ||pornhub-d.com^
+||pornhub-d.com^
 ||pornhuv.com^
-! dead 2026-11-22 ||pornleep.com^
+||pornleep.com^
 ||pornlist.tv^
 ||porntrack.com^
 ||portal-xiva.yandex.net^
 ||pos.baidu.com^
 ||possibleboats.com^
 ||postaffiliatepro.com^
-! dead 2026-11-15 ||postclick.com^
+||postclick.com^
 ||postclickmarketing.com^
 ||postimage.co^
 ||postitial.com^
@@ -7735,7 +7735,7 @@ http://twitcount.com$3p
 ||ppcprotect.com^
 ||ppmobiles.com^
 ||pps-log.op-mobile.opera.com^
-! dead 2026-10-04 ||pqe.io^
+||pqe.io^
 ||praetox.com^
 ||pr-bh.ybp.yahoo.com^
 ||prd-collector-anon.playbuzz.com^
@@ -7767,7 +7767,7 @@ http://twitcount.com$3p
 ||prismapp-files.s3.amazonaws.com^
 ||pritmail-granoviet.com^
 ||privacy-center.org^
-! dead 2026-11-22 ||privacymanager.io^
+||privacymanager.io^
 ||privacysearching.com^
 ||privatecash.com^
 ||privatestats.whatsapp.net^
@@ -7834,9 +7834,9 @@ http://twitcount.com$3p
 ||prscripts.com^
 ||prsitecheck.com^
 ||prweb.com^
-! dead 2026-11-22 ||prxonline.com^
+||prxonline.com^
 ||ps3cfw.com^
-! dead 2026-11-15 ||pseepsie.com^
+||pseepsie.com^
 ||pslweb.org^
 ||pstatp.com^
 ||pstreetex.com^
@@ -7867,7 +7867,7 @@ http://twitcount.com$3p
 ||puffyloss.com^
 ||puffypurpose.com^
 ||puhtml.com^
-! dead 2026-11-15 ||pulpix.com^
+||pulpix.com^
 ||pulpo.com^
 ||pulse360.com^
 ||pulse.yahoo.com^
@@ -7876,7 +7876,7 @@ http://twitcount.com$3p
 ||pumpkin.abine.com^
 ||purch.com^
 ||purechat.com^
-! dead 2026-11-15 ||purefuck.com^
+||purefuck.com^
 ||purelander.com^
 ||purenudism.com^
 ||puretechglobal.com^
@@ -7886,7 +7886,7 @@ http://twitcount.com$3p
 ||puserving.com^
 ! dead 2026-08-02 ||pushails.com^
 ||pushame.com^
-! dead 2026-11-15 ||pushance.com^
+||pushance.com^
 ||pushapi.lenovomm.com^
 ||pushcloud.xyz^
 ||pushcrew.com^
@@ -7896,7 +7896,7 @@ http://twitcount.com$3p
 ||pushible.com^
 ! dead 2026-08-02 ||pushlaram.com^
 ||pushlum.com^
-! dead 2026-11-15 ||pushmejs.com^
+||pushmejs.com^
 ||pushnami.com^
 ||pushno.com^
 ||push-notifications.top^
@@ -7917,7 +7917,7 @@ http://twitcount.com$3p
 ||px.staticfiles.at^
 ||px-cloud.net^
 ||pxlgnpgecom-a.akamaihd.net^
-! dead 2026-11-15 ||pymx5.com^
+||pymx5.com^
 ||q1connect.com^
 ||q8ntfhfngm.com^
 ||q20jqurls0y7gk8.info^
@@ -8024,7 +8024,7 @@ http://twitcount.com$3p
 ||realtracker.com^
 ||realvu.net^
 ! dead 2026-11-15 ||rebel.ai^
-! dead 2026-11-15 ||rebelai.com^
+||rebelai.com^
 ||receiver.habby.mobi^
 ||receivetipstricks.com^
 ||receptivereaction.com^
@@ -8059,7 +8059,7 @@ http://twitcount.com$3p
 ||refpa.top^
 ||regstat.betfair.com^
 ||regularplants.com^
-||regulationprivilegescan.top^
+! dead 2026-12-06 ||regulationprivilegescan.top^
 ||reimage.org^
 ! dead 2026-07-26 ||reimage.us.com^
 ||reimage-app-manager.en.aptoide.com^
@@ -8089,7 +8089,7 @@ http://twitcount.com$3p
 ||report-uri.com^
 ||report-uri.highwebmedia.com^
 ||requestmetrics.com^
-! dead 2026-11-15 ||resalag.com^
+||resalag.com^
 ||research.de.com^
 ||researchnow.com^
 ||reson8.com^
@@ -8159,7 +8159,7 @@ http://twitcount.com$3p
 ||roq.ad^
 ||rosetta.prod.ps.bild.de^
 ||rotapost.ru^
-! dead 2026-11-15 ||rouonixon.com^
+||rouonixon.com^
 ||routetracko.com^
 ||roxot-panel.com^
 ||royalacecampaign.com^
@@ -8175,7 +8175,7 @@ http://twitcount.com$3p
 ||rtam-collector.snapchat.com^
 ||rtbclick.net^
 ||rtbmarkt.de^
-! dead 2026-11-15 ||rtbpop.com^
+||rtbpop.com^
 ||rtmark.net^
 ||rtnews.pro^
 ||rtstats.com^
@@ -8197,7 +8197,7 @@ http://twitcount.com$3p
 ||rutarget.ru^
 ||rvty.net^
 ||rwadx.com^
-! dead 2026-11-15 ||rxthdr.com^
+||rxthdr.com^
 ||ryke4peep.com^
 ||ryonosuke.jp^
 ||ryte.com^
@@ -8250,7 +8250,7 @@ http://twitcount.com$3p
 ||samizdat-graphql.nytimes.com^
 ||samplicio.us^
 ||samsungacr.com^
-! dead 2026-11-15 ||samsungadhub.com^
+||samsungadhub.com^
 ||samsungads.com^
 ||sanalytics.verizon.com^
 ||sanalytics.verizonwireless.com^
@@ -8264,7 +8264,7 @@ http://twitcount.com$3p
 ! dead 2026-11-15 ||satisfyingdate.com^
 ||satismeter.com^
 ||saucelabs.com^
-! dead 2026-11-15 ||savagegrowplus.com^
+||savagegrowplus.com^
 ||saveperks.com^
 ! dead 2026-07-26 ||savorystructure.com^
 ||saygames.io^
@@ -8315,7 +8315,7 @@ http://twitcount.com$3p
 ||searchconverterz.com^
 ||searchdimension.com^
 ||searchflings.com^
-! dead 2026-11-15 ||searchformsonline.com^
+||searchformsonline.com^
 ||searchguide.windstream.net^
 ||searchinquire.com^
 ||searchiq.co^
@@ -8399,9 +8399,9 @@ http://twitcount.com$3p
 ||service.t.sina.com.cn^
 ||services.social.microsoft.com^
 ||servicesupport.hicloud.com^
-! dead 2026-11-15 ||servingmillions.com^
+||servingmillions.com^
 ||serving-sys.com^
-! dead 2026-11-15 ||servsave.com^
+||servsave.com^
 ||sessioncam.com^
 ||sevendollarclick.com^
 ||sexad.com^
@@ -8429,12 +8429,12 @@ http://twitcount.com$3p
 ||shapelcounset.xyz^
 ||shareaholic.com^
 ||shareaholic.net^
-! dead 2026-11-22 ||sharedid.org^
+||sharedid.org^
 ||sharefreeall.com^
 ||sharelive.net^
 ||sharethis.com^
 ||sharethrough.com^
-! dead 2026-11-22 ||shareyourcharities.com^
+||shareyourcharities.com^
 ||shasta-mrs.symantec.com^
 ||shemedia.com^
 ||shen5511.com^
@@ -8466,7 +8466,7 @@ http://twitcount.com$3p
 ||sillyscrew.com^
 ||silverpush.co^
 ||silverpush.com^
-! dead 2026-11-15 ||simility.com^
+||simility.com^
 ||simpleanalytics.io^
 ||simple-cdn.s3.amazonaws.com^
 ||simplereach.com^
@@ -8486,7 +8486,7 @@ http://twitcount.com$3p
 ||siteimproveanalytics.com^
 ||sitemaji.com^
 ||sitescout.com^
-! dead 2026-11-15 ||sitestat.com^
+||sitestat.com^
 ||sitestats.com^
 ||sitewit.com^
 ||sixads.net^
@@ -8531,8 +8531,8 @@ http://twitcount.com$3p
 ||smartcontext.pl^
 ||smartcookies.it^
 ||smart-data-systems.com^
-! dead 2026-11-15 ||smartdevicemedia.com^
-! dead 2026-11-15 ||smart-dmp.com^
+||smartdevicemedia.com^
+||smart-dmp.com^
 ||smartdreamers.com^
 ||smartdreamers.ro^
 ||smartemailing.cz^
@@ -8614,7 +8614,7 @@ http://twitcount.com$3p
 ||sonar.fedex.epsihost.com^
 ||s-onetag.com^
 ||soniccode.net^
-! dead 2026-11-15 ||sonicnotify.com^
+||sonicnotify.com^
 ||sonobi.com^
 ||soom.la^
 ||soomla.com^
@@ -8622,7 +8622,7 @@ http://twitcount.com$3p
 ||sophisticatedstove.com^
 ||sophosxl.net^
 ||sopr-api.cian.ru^
-! dead 2026-11-15 ||sortable.com^
+||sortable.com^
 ||soundest.net^
 ||source.mmi.bemobile.ua^
 ||sourceknowledge.com^
@@ -8640,7 +8640,7 @@ http://twitcount.com$3p
 ||specificclick.net^
 ||specificmedia.co.uk^
 ||specificmedia.com^
-! dead 2026-11-15 ||spectate.com^
+||spectate.com^
 ||spectrum.gettyimages.com^
 ||speedcount.de^
 ||speedcurve.com^
@@ -8682,7 +8682,7 @@ http://twitcount.com$3p
 ||spyhunter-download.s3.amazonaws.com^
 ||spylink.net^
 ||spylog.com^
-! dead 2026-11-15 ||spyoff.com^
+||spyoff.com^
 ||spyover.com^
 ||spypush.com^
 ||spysherrif-anti-spyware.apponic.com^
@@ -8802,7 +8802,7 @@ http://twitcount.com$3p
 ||stats.monohost.com^
 ||stats.net^
 ||stats.nextcloud.com^
-||stats.noblogs.org^
+! dead 2026-12-06 ||stats.noblogs.org^
 ||stats.norton.com^
 ||stats.pandora.com^
 ||stats.popcap.com^
@@ -8848,7 +8848,7 @@ http://twitcount.com$3p
 ||storage.icorp.ro^
 ! dead 2026-08-02 ||storesurprise.com^
 ||storetail.io^
-! dead 2026-11-15 ||stormtrk.com^
+||stormtrk.com^
 ||storygize.net^
 ||straightnest.com^
 ||strands.com^
@@ -8861,7 +8861,7 @@ http://twitcount.com$3p
 ||streetmetrics.io^
 ||strikeadcdn.s3.amazonaws.com^
 ! dead 2026-08-09 ||strivesidewalk.com^
-! dead 2026-11-15 ||strmtrk.com^
+||strmtrk.com^
 ||stronginfo24.com^
 ||strpjmp.com^
 ||studads.com^
@@ -8878,7 +8878,7 @@ http://twitcount.com$3p
 ||sugoicounter.com^
 ||sulvo.com^
 ||sumatoad.com^
-! dead 2026-11-15 ||summerhamster.com^
+||summerhamster.com^
 ||sumo.com^
 ||sumome.com^
 ||sunmaker.com^
@@ -8917,12 +8917,12 @@ http://twitcount.com$3p
 ||survata.com^
 ||survata.net^
 ||surveynetworks.com^
-! dead 2026-11-15 ||surveypopups.com^
+||surveypopups.com^
 ||surveypush.com^
 ||surveysampling.com^
 ||susapi.lenovomm.com^
 ||s-usc1c-nss-236.firebaseio.com^
-! dead 2026-11-15 ||swan-swan-goose.com^
+||swan-swan-goose.com^
 ||swiftfling.com^
 ||swingpaints.com^
 ||switchadhub.com^
@@ -8955,7 +8955,7 @@ http://twitcount.com$3p
 ||t1.daumcdn.net^
 ||t2.hulu.com^
 ||t7strip.com^
-! dead 2026-11-15 ||t8webware.com^
+||t8webware.com^
 ||t2-1.p-cdn.us^
 ||t26.net^
 ||t.9gag.com^
@@ -8975,11 +8975,11 @@ http://twitcount.com$3p
 ||tag.brandcdn.com^
 ||tagbucket.cc^
 ||tagcommander.com^
-! dead 2026-11-15 ||tagdatax.com^
+||tagdatax.com^
 ||tagdelivery.com^
 ||tagger.opecloud.com^
 ||taggify.net^
-! dead 2026-11-15 ||tagman.com^
+||tagman.com^
 ||tagmanager.google.com^
 ||tags.wdsvc.net^
 ||tagsrvcs.com^
@@ -9069,7 +9069,7 @@ http://twitcount.com$3p
 ||terrasdsdstd.com^
 ||teser.net^
 ||tesseradigital.com^
-! dead 2026-11-22 ||testcnx.com^
+||testcnx.com^
 ||testly.com^
 ||textadsgoldmine.com^
 ||texthelpkentico.blob.core.windows.net^
@@ -9094,7 +9094,7 @@ http://twitcount.com$3p
 ||theoptimizer.io^
 ||theparkingplace.com^
 ||thepeoplessuccesssystem.com^
-! dead 2026-11-15 ||thepornstarsecret.com^
+||thepornstarsecret.com^
 ||theshipyard.com^
 ||thetradedesk.com^
 ||thetrafficexchangescript.com^
@@ -9153,7 +9153,7 @@ http://twitcount.com$3p
 ||tobaltoyon.com^
 ||tobii.com^
 ||todo.vu^
-! dead 2026-11-15 ||toglooman.com^
+||toglooman.com^
 ||tolyafbnjt9dedjj10.com^
 ||tonefuse.com^
 ||tonetag.com^
@@ -9163,7 +9163,7 @@ http://twitcount.com$3p
 ||tools-affil2.com^
 ||top100.ru^
 ||top-fwz1.mail.ru^
-! dead 2026-11-15 ||topgamescentre.com^
+||topgamescentre.com^
 ||toplist.cz^
 ||top-nudism.eu^
 ||topoffers.com^
@@ -9232,7 +9232,7 @@ http://twitcount.com$3p
 ||tracker-api.my.com^
 ||tracker-free.com^
 ||tracker-software.com^
-||trackier.vip^
+! dead 2026-12-06 ||trackier.vip^
 ||tracking202.com^
 ||tracking.3ds.com^
 ||tracking.bi.psafe.com^
@@ -9342,8 +9342,8 @@ http://twitcount.com$3p
 ||trialfire.com^
 ||tribalfusion.com^
 ||tribdss.com^
-! dead 2026-10-04 ||tribl.io^
-! dead 2026-11-15 ||triblio.com^
+||tribl.io^
+||triblio.com^
 ||triggeredmail.appspot.com^
 ||trillbit.com^
 ||triplelift.com^
@@ -9367,7 +9367,7 @@ http://twitcount.com$3p
 ||truckloadofads.com^
 ||truckstomatoes.com^
 ||truefortnite.com^
-! dead 2026-11-15 ||truepush.com^
+||truepush.com^
 ||truex.com^
 ||trunblock.com^
 ||trustaffs.com^
@@ -9381,13 +9381,13 @@ http://twitcount.com$3p
 ||trwv.net^
 ||tryadhawk.com^
 ||trymask.com^
-! dead 2026-11-15 ||tslomhfys.com^
+||tslomhfys.com^
 ! dead 2026-08-09 ||ts-syndicate.com^
 ||tsyndicate.com^
 ||ttbm.com^
 ||ttmetrics.jcpenney.com^
-! dead 2026-11-15 ||ttnrd.com^
-! dead 2026-11-15 ||tube188.com^
+||ttnrd.com^
+||tube188.com^
 ||tube2017.com^
 ||tubecorporate.com^
 ||tubemogul.com^
@@ -9541,7 +9541,7 @@ http://twitcount.com$3p
 ||vcmedia.vn^
 ||vcommission.com^
 ||vdo.ai^
-! dead 2026-11-15 ||vdopia.com^
+||vdopia.com^
 ||veee004.com^
 ||veinteractive.com^
 ||velocitycdn.com^
@@ -9549,7 +9549,7 @@ http://twitcount.com$3p
 ||venetrigni.com^
 ||vercel-insights.com^
 ||verifycaptcha.com^
-! dead 2026-11-22 ||verifysuper.com^
+||verifysuper.com^
 ! dead 2026-08-02 ||verifyvegetable.com^
 ||verint.com^
 ||verse.io^
@@ -9569,7 +9569,7 @@ http://twitcount.com$3p
 ||viafoura.com^
 ||viafoura.net^
 ||viantinc.com^
-! dead 2026-11-15 ||viatepigan.com^
+||viatepigan.com^
 ||vibecdn.forkcdn.com^
 ||vibrantmedia.com^
 ||viceoffers.com^
@@ -9578,7 +9578,7 @@ http://twitcount.com$3p
 ||vidazoo.com^
 ||videmob.com^
 ||video-fa.scdn.co^
-! dead 2026-11-22 ||videopal.io^
+||videopal.io^
 ||videopal.me^
 ||videoplaza.tv^
 ||videoscdn.online^
@@ -9593,7 +9593,7 @@ http://twitcount.com$3p
 ||vietnamnetad.vn^
 ||viewdeos.com^
 ||viewedit.com^
-! dead 2026-11-15 ||viewmypdf.com^
+||viewmypdf.com^
 ||views.hulu.com^
 ||viksaffiliates.com^
 ||vilynx.com^
@@ -9642,7 +9642,7 @@ http://twitcount.com$3p
 ||voluumdsp.com^
 ||voluumtlkrnarketing.com^
 ||voluumtrk.com^
-! dead 2026-11-15 ||voodooparking.com^
+||voodooparking.com^
 ||vortex.hulu.com^
 ||voyeurhit.com^
 ||vpadn.com^
@@ -9668,7 +9668,7 @@ http://twitcount.com$3p
 ||w.soundcloud.com^
 ||waardex.com^
 ||wafvertizing.crazygames.com^
-! dead 2026-11-15 ||waisheph.com^
+||waisheph.com^
 ||wal.wolfram.com^
 ||walkme.com^
 ||walsalladvertiser.co.uk^
@@ -9723,7 +9723,7 @@ http://twitcount.com$3p
 ||webmasterplan.de^
 ||webmecanik.com^
 ||webmetrics.com^
-||webmine.cz^
+! dead 2026-12-06 ||webmine.cz^
 ||webminepool.com^
 ||webmoney.ru^
 ||web-networking.com^
@@ -9744,7 +9744,7 @@ http://twitcount.com$3p
 ||website.ws^
 ||websitealive3.com^
 ||websitealive.com^
-! dead 2026-11-15 ||websponsors.com^
+||websponsors.com^
 ||webstat.channel4.com^
 ||web-stats.org^
 ||webterren.com^
@@ -9786,7 +9786,7 @@ http://twitcount.com$3p
 ||wickedreports.com^
 ||widdit.com^
 ||widerplanet.com^
-! dead 2026-11-15 ||widespace.com^
+||widespace.com^
 ||widget.weibo.com^
 ||widgetbucks.com^
 ||widgets.trustedshops.com^
@@ -9795,7 +9795,7 @@ http://twitcount.com$3p
 ||wildhogmailer.com^
 ||wildskymedia.com^
 ||wildxxxhardcore.com^
-! dead 2026-11-15 ||wimi5.com^
+||wimi5.com^
 ||winadiscount.com^
 ||window.nixnet.cz^
 ||windowssearch-exp.com^
@@ -9830,7 +9830,7 @@ http://twitcount.com$3p
 ||wowtrk.com^
 ||wp.gl^
 ||wpa.qq.com^
-||wpadkigwiazd.pl^
+! dead 2026-12-06 ||wpadkigwiazd.pl^
 ||wpadmngr.com^
 ||wpnjs.com^
 ||wpnsrv.com^
@@ -9899,7 +9899,7 @@ http://twitcount.com$3p
 ||xn--discrd-zxa.com^
 ||xnxxcomvideos.com^
 ||xnylfcp.com^
-! dead 2026-11-15 ||xn--yotbe-lvab.com^
+||xn--yotbe-lvab.com^
 ||xn--yutube-iqc.com^
 ||xovq5nemr.com^
 ||xpj29977.com^
@@ -9957,17 +9957,17 @@ http://twitcount.com$3p
 ||yieldlab.net^
 ||yieldlift.com^
 ||yieldlove.com^
-! dead 2026-11-15 ||yieldmanager.com^
+||yieldmanager.com^
 ||yieldmanager.net^
 ||yieldmo.com^
 ||yieldoptimizer.com^
-! dead 2026-11-15 ||yieldr.com^
+||yieldr.com^
 ||yieldsoftware.com^
 ||yieldtraffic.com^
 ||yip.su^
 ||yipes.com^
 ||yjtag.jp^
-! dead 2026-11-15 ||yldbt.com^
+||yldbt.com^
 ||yllix.com^
 ||yoc-adserver.com^
 ||yoggrt.com^
@@ -10001,7 +10001,7 @@ http://twitcount.com$3p
 ||youtibe.com^
 ||youtubevanced.com^
 ||youtube-vanced.en.uptodown.com^
-! dead 2026-11-15 ||youtuhbe.com^
+||youtuhbe.com^
 ||youutube.com^
 ||youvetube.com^
 ||youxiaoad.com^
@@ -10096,7 +10096,7 @@ http://twitcount.com$3p
 ||zohostatic.com^
 ||zohowebstatic.com^
 ||zonatorrent.es^
-! dead 2026-11-15 ||zoneprotect.com^
+||zoneprotect.com^
 ||zoneprotect-antispyware.soft32.com^
 ||zoneprotect-antispyware.updatestar.com^
 ||zononi.com^
